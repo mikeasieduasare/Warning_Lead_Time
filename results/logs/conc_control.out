@@ -1,0 +1,58 @@
+fast AUROC validated against sklearn: max diff 2.91e-08
+
+========================================================================================================
+Linear-radiography   metric=accuracy   concordant n=95 (47neg/48pos)
+========================================================================================================
+run                   a* full  a* conc   conc bootstrap 90% (c=censored)      matched control, 500 draws
+DenseNet121_seed0       0.474     cens           0.737[0.105,0.947] c69%          0.316[0.211,0.474] c0%
+DenseNet121_seed1       0.474     cens           0.474[0.211,0.737] c79%          0.368[0.263,0.474] c0%
+DenseNet121_seed2       0.474    0.368            0.368[0.263,0.684] c3%          0.263[0.211,0.368] c0%
+ResNet18_seed0          0.526     cens           0.789[0.297,0.947] c91%          0.316[0.263,0.421] c0%
+ResNet18_seed1          0.526     cens          0.684[0.684,0.684] c100%          0.474[0.368,0.632] c0%
+ResNet18_seed2          0.421    0.316            0.316[0.211,0.421] c0%          0.263[0.211,0.316] c0%
+ViT_B16_seed0           0.579     cens           0.842[0.579,0.947] c92%          0.526[0.368,0.684] c0%
+ViT_B16_seed1           0.526     cens           0.947[0.158,0.947] c98%          0.474[0.368,0.579] c0%
+ViT_B16_seed2           0.579     cens           0.421[0.200,0.663] c99%          0.421[0.316,0.579] c0%
+
+========================================================================================================
+Linear-histopathology   metric=AUROC   concordant n=177 (65neg/112pos)
+========================================================================================================
+run                   a* full  a* conc   conc bootstrap 90% (c=censored)      matched control, 500 draws
+DenseNet121_seed0       0.632    0.684            0.684[0.632,0.737] c0%          0.632[0.579,0.632] c0%
+DenseNet121_seed1       0.632    0.842           0.789[0.632,0.947] c18%          0.632[0.579,0.684] c0%
+DenseNet121_seed2       0.526    0.789            0.789[0.632,0.947] c4%          0.526[0.526,0.579] c0%
+ResNet18_seed0          0.632    0.737            0.737[0.632,0.842] c0%          0.632[0.579,0.632] c0%
+ResNet18_seed1          0.632    0.737            0.737[0.684,0.842] c0%          0.632[0.579,0.684] c0%
+ResNet18_seed2          0.579    0.842           0.789[0.684,0.947] c11%          0.632[0.579,0.684] c0%
+ViT_B16_seed0           0.632    0.632            0.632[0.632,0.684] c0%          0.632[0.632,0.684] c0%
+ViT_B16_seed1           0.632    0.632            0.632[0.579,0.684] c0%          0.632[0.579,0.632] c0%
+ViT_B16_seed2           0.632    0.632            0.632[0.579,0.684] c0%          0.632[0.579,0.684] c0%
+
+========================================================================================================
+FDA-radiography   metric=accuracy   concordant n=95 (47neg/48pos)
+========================================================================================================
+run                   a* full  a* conc   conc bootstrap 90% (c=censored)      matched control, 500 draws
+DenseNet121_seed0        cens     cens           0.842[0.368,0.895] c71%         0.895[0.632,0.947] c74%
+DenseNet121_seed1        cens     cens           0.895[0.632,0.947] c83%         0.895[0.705,0.947] c74%
+DenseNet121_seed2        cens     cens           0.947[0.684,0.947] c72%         0.895[0.789,0.947] c81%
+ResNet18_seed0           cens     cens           0.842[0.737,0.947] c53%         0.947[0.789,0.947] c50%
+ResNet18_seed1           cens     cens           0.737[0.526,0.947] c93%         0.842[0.726,0.947] c89%
+ResNet18_seed2           cens     cens           0.737[0.526,0.947] c81%         0.842[0.684,0.947] c70%
+ViT_B16_seed0           0.526    0.684            0.684[0.526,0.895] c2%          0.579[0.526,0.737] c0%
+ViT_B16_seed1            cens     cens           0.842[0.789,0.895] c64%         0.789[0.632,0.947] c42%
+ViT_B16_seed2            cens     cens           0.737[0.684,0.947] c89%         0.895[0.679,0.947] c84%
+
+========================================================================================================
+FDA-histopathology   metric=AUROC   concordant n=177 (65neg/112pos)
+========================================================================================================
+run                   a* full  a* conc   conc bootstrap 90% (c=censored)      matched control, 500 draws
+DenseNet121_seed0        cens     cens          0.947[0.947,0.947] c100%         never crossed (500/500)
+DenseNet121_seed1        cens     cens         never crossed (2000/2000)         0.947[0.895,0.947] c97%
+DenseNet121_seed2        cens     cens         never crossed (2000/2000)         0.947[0.947,0.947] c98%
+ResNet18_seed0           cens     cens         never crossed (2000/2000)         0.947[0.895,0.947] c94%
+ResNet18_seed1           cens     cens         never crossed (2000/2000)         0.947[0.895,0.947] c85%
+ResNet18_seed2           cens     cens           0.947[0.895,0.947] c93%         0.947[0.895,0.947] c68%
+ViT_B16_seed0            cens     cens         never crossed (2000/2000)         never crossed (500/500)
+ViT_B16_seed1            cens     cens         never crossed (2000/2000)         never crossed (500/500)
+ViT_B16_seed2            cens     cens         never crossed (2000/2000)         never crossed (500/500)
+

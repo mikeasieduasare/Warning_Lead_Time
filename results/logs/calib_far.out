@@ -1,0 +1,20 @@
+Achieved family-level FAR at per-detector nominal rate 0.01, 250 surrogates
+The published matched operating point is an overall FAR of 0.02.
+
+experiment                     pooled-LORO         arch-LORO        znorm-LORO
+FDA-radiography                     0.0204            0.0000            0.0338
+FDA-histopathology                  0.0129            0.0000            0.0111
+Linear-radiography                  0.0253            0.0000            0.0182
+Linear-histopathology               0.0080            0.0000            0.0138
+
+MEAN across experiments             0.0167            0.0000            0.0192
+
+  pooled-LORO    FAR=0.0167   1.00x the published scheme's rate
+  arch-LORO      FAR=0.0000   0.00x the published scheme's rate
+  znorm-LORO     FAR=0.0192   1.15x the published scheme's rate
+
+If a scheme's FAR exceeds the published scheme's, its higher coverage
+is bought with specificity and the two are NOT comparable. In that case
+the scheme must be recalibrated down to a matched FAR before its
+coverage can be quoted against 11/19.
+exit=0

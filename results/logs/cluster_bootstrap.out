@@ -1,0 +1,18 @@
+clusters (domain x architecture x seed): 18; containing a confirmed failure: 18; failures 19
+bootstrap resamples with at least one failure: 10000/10000
+
+  monitor               share warned            95% CI   median WLT            95% CI   mean WLT            95% CI
+  family 0.010                 0.474    [0.263, 0.684]        0.158    [0.158, 0.368]      0.228    [0.148, 0.316]
+  Shell 0.100                  0.158    [0.000, 0.316]        0.105    [0.105, 0.211]      0.140    [0.105, 0.211]
+  CUSUM 0.005                  0.684    [0.444, 0.889]        0.211    [0.158, 0.316]      0.231    [0.172, 0.289]
+  standardized 0.008           0.789    [0.600, 0.950]        0.158    [0.105, 0.158]      0.126    [0.101, 0.154]
+  family 0.006                 0.474    [0.263, 0.684]        0.158    [0.105, 0.316]      0.211    [0.140, 0.284]
+  Shell 0.050                  0.158    [0.000, 0.316]        0.105    [0.053, 0.211]      0.123    [0.053, 0.211]
+
+  paired difference in share warned (95% CI; share of resamples <= 0)
+    family 0.010 - Shell 0.100: +0.316 [0.053, 0.579]  P(<=0) 0.0118
+    family 0.006 - Shell 0.050: +0.316 [0.053, 0.579]  P(<=0) 0.0118
+    CUSUM 0.005 - Shell 0.100: +0.526 [0.316, 0.737]  P(<=0) 0.0000
+    standardized 0.008 - Shell 0.100: +0.632 [0.421, 0.833]  P(<=0) 0.0000
+    standardized 0.008 - family 0.010: +0.316 [0.056, 0.556]  P(<=0) 0.0119
+    CUSUM 0.005 - family 0.010: +0.211 [0.053, 0.389]  P(<=0) 0.0099

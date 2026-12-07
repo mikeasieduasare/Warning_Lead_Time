@@ -1,0 +1,84 @@
+GATE AC1 recompute max abs diff 3.58e-05 (stored keys are float32)  PASS
+  done FDA-radiography
+  done FDA-histopathology
+  done Linear-radiography
+  done Linear-histopathology
+
+GATES (real-run coverage, alarm availability)
+  PASS  family 0.010: 9/19 (expected 9)
+  PASS  Shell 0.100: 3/19 (expected 3)
+  PASS  standardized 0.008: 15/19 (expected 15)
+  PASS  CUSUM 0.005: 13/19 (expected 13)
+
+A. FALSE-ALARM RATE ON UNSHIFTED (alpha = 0) PANELS, 20 levels, 400 null trajectories per run
+  family 0.006         mean 0.0849  median run 0.0000  runs >0.05: 5/36  runs = 1.0: 2/36
+        FDA-radiography 0.0319  FDA-histopathology 0.3047  Linear-radiography 0.0000  Linear-histopathology 0.0031
+  family 0.010         mean 0.1073  median run 0.0000  runs >0.05: 5/36  runs = 1.0: 3/36
+        FDA-radiography 0.1214  FDA-histopathology 0.3047  Linear-radiography 0.0000  Linear-histopathology 0.0031
+  family 0.050         mean 0.1538  median run 0.0000  runs >0.05: 7/36  runs = 1.0: 4/36
+        FDA-radiography 0.1319  FDA-histopathology 0.3722  Linear-radiography 0.0000  Linear-histopathology 0.1111
+  Shell 0.050          mean 0.0002  median run 0.0000  runs >0.05: 0/36  runs = 1.0: 0/36
+        FDA-radiography 0.0006  FDA-histopathology 0.0000  Linear-radiography 0.0000  Linear-histopathology 0.0003
+  Shell 0.100          mean 0.0002  median run 0.0000  runs >0.05: 0/36  runs = 1.0: 0/36
+        FDA-radiography 0.0006  FDA-histopathology 0.0000  Linear-radiography 0.0000  Linear-histopathology 0.0003
+  standardized 0.008   mean 0.2057  median run 0.1963  runs >0.05: 36/36  runs = 1.0: 0/36
+        FDA-radiography 0.2036  FDA-histopathology 0.1694  Linear-radiography 0.2556  Linear-histopathology 0.1942
+  CUSUM 0.005          mean 0.4990  median run 0.4800  runs >0.05: 19/36  runs = 1.0: 17/36
+        FDA-radiography 0.5514  FDA-histopathology 0.6669  Linear-radiography 0.2222  Linear-histopathology 0.5556
+
+B. SHIFT-ATTRIBUTABLE WARNINGS (p0 = null share alarming at or before the real alarm level)
+  family 0.006         warned  9/19; p0 <= 0.05:  9/19; p0 <= 0.01:  8/19; median lead of p0<=0.05 warnings 0.158
+  family 0.010         warned  9/19; p0 <= 0.05:  8/19; p0 <= 0.01:  8/19; median lead of p0<=0.05 warnings 0.158
+  family 0.050         warned 13/19; p0 <= 0.05: 11/19; p0 <= 0.01: 11/19; median lead of p0<=0.05 warnings 0.211
+  Shell 0.050          warned  3/19; p0 <= 0.05:  3/19; p0 <= 0.01:  3/19; median lead of p0<=0.05 warnings 0.105
+  Shell 0.100          warned  3/19; p0 <= 0.05:  3/19; p0 <= 0.01:  3/19; median lead of p0<=0.05 warnings 0.105
+  standardized 0.008   warned 15/19; p0 <= 0.05: 14/19; p0 <= 0.01:  3/19; median lead of p0<=0.05 warnings 0.158
+  CUSUM 0.005          warned 13/19; p0 <= 0.05: 12/19; p0 <= 0.01: 10/19; median lead of p0<=0.05 warnings 0.211
+
+  family 0.010: failure, alarm level index, lead, p0
+    ('FDA-radiography', 'ViT_B16', 0)               1  0.474  0.560
+    ('Linear-histopathology', 'DenseNet121', 0)     7  0.263  0.000
+    ('Linear-histopathology', 'DenseNet121', 1)     9  0.158  0.000
+    ('Linear-histopathology', 'ResNet18', 1)        7  0.263  0.000
+    ('Linear-histopathology', 'ResNet18', 2)        8  0.158  0.000
+    ('Linear-histopathology', 'ViT_B16', 2)         5  0.368  0.003
+    ('Linear-radiography', 'DenseNet121', 0)        6  0.158  0.000
+    ('Linear-radiography', 'ResNet18', 0)           9  0.053  0.000
+    ('Linear-radiography', 'ViT_B16', 2)            8  0.158  0.000
+
+  standardized 0.008: failure, alarm level index, lead, p0
+    ('FDA-radiography', 'ViT_B16', 0)               9  0.053  0.015
+    ('Linear-histopathology', 'DenseNet121', 0)     9  0.158  0.020
+    ('Linear-histopathology', 'DenseNet121', 1)     9  0.158  0.050
+    ('Linear-histopathology', 'DenseNet121', 2)     8  0.105  0.010
+    ('Linear-histopathology', 'ResNet18', 0)        9  0.158  0.030
+    ('Linear-histopathology', 'ResNet18', 1)        9  0.158  0.022
+    ('Linear-histopathology', 'ResNet18', 2)        9  0.105  0.018
+    ('Linear-histopathology', 'ViT_B16', 0)         8  0.211  0.005
+    ('Linear-histopathology', 'ViT_B16', 1)         9  0.158  0.015
+    ('Linear-histopathology', 'ViT_B16', 2)         8  0.211  0.015
+    ('Linear-radiography', 'ResNet18', 0)           9  0.053  0.028
+    ('Linear-radiography', 'ResNet18', 1)           9  0.053  0.045
+    ('Linear-radiography', 'ViT_B16', 0)            8  0.158  0.010
+    ('Linear-radiography', 'ViT_B16', 1)            9  0.053  0.045
+    ('Linear-radiography', 'ViT_B16', 2)            9  0.105  0.055
+
+  CUSUM 0.005: failure, alarm level index, lead, p0
+    ('FDA-radiography', 'ViT_B16', 0)               2  0.421  0.030
+    ('Linear-histopathology', 'DenseNet121', 0)     5  0.368  0.000
+    ('Linear-histopathology', 'DenseNet121', 1)     6  0.316  0.000
+    ('Linear-histopathology', 'DenseNet121', 2)     9  0.053  0.000
+    ('Linear-histopathology', 'ResNet18', 1)        8  0.211  0.000
+    ('Linear-histopathology', 'ResNet18', 2)        8  0.158  0.000
+    ('Linear-histopathology', 'ViT_B16', 1)         6  0.316  0.022
+    ('Linear-histopathology', 'ViT_B16', 2)         4  0.421  1.000
+    ('Linear-radiography', 'DenseNet121', 0)        5  0.211  0.000
+    ('Linear-radiography', 'DenseNet121', 1)        8  0.053  0.000
+    ('Linear-radiography', 'ResNet18', 0)           7  0.158  0.000
+    ('Linear-radiography', 'ViT_B16', 0)           10  0.053  0.000
+    ('Linear-radiography', 'ViT_B16', 2)            6  0.263  0.000
+
+  Shell 0.100: failure, alarm level index, lead, p0
+    ('FDA-radiography', 'ViT_B16', 0)               8  0.105  0.000
+    ('Linear-histopathology', 'DenseNet121', 2)     8  0.105  0.000
+    ('Linear-radiography', 'ViT_B16', 2)            7  0.211  0.000

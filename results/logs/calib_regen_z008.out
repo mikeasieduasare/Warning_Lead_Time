@@ -1,0 +1,2 @@
+mode znorm, offsets [0, 100, 200], 400 surrogates, Table 2 estimator (per-run seeds)
+  scheme       nominal       FAR       sd      cov    lead

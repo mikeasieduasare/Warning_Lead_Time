@@ -1,0 +1,36 @@
+computing single-family LORO onsets (tau-independent)...
+  FDA-radiography
+  FDA-histopathology
+  Linear-radiography
+  Linear-histopathology
+
+==============================================================================================
+TABLE A   tau applied jointly to accuracy and AUROC (published convention)
+==============================================================================================
+  tau  confirmed   Shell cov   single-family cov   median lead
+ 0.60         173/17 = 0.176       13/17 = 0.765         0.368
+      per-experiment confirmed: {'FDA-radiography': 1, 'FDA-histopathology': 0, 'Linear-radiography': 7, 'Linear-histopathology': 9}
+ 0.65         193/19 = 0.158       12/19 = 0.632         0.263
+      per-experiment confirmed: {'FDA-radiography': 1, 'FDA-histopathology': 0, 'Linear-radiography': 9, 'Linear-histopathology': 9}
+ 0.70         193/19 = 0.158       11/19 = 0.579         0.211
+      per-experiment confirmed: {'FDA-radiography': 1, 'FDA-histopathology': 0, 'Linear-radiography': 9, 'Linear-histopathology': 9}
+      GATE at tau=0.70: PASSED
+ 0.75         254/25 = 0.160       13/25 = 0.520         0.263
+      per-experiment confirmed: {'FDA-radiography': 3, 'FDA-histopathology': 4, 'Linear-radiography': 9, 'Linear-histopathology': 9}
+ 0.80         316/31 = 0.194       18/31 = 0.581         0.237
+      per-experiment confirmed: {'FDA-radiography': 7, 'FDA-histopathology': 6, 'Linear-radiography': 9, 'Linear-histopathology': 9}
+
+==============================================================================================
+TABLE B   tau_accuracy and tau_AUROC varied independently
+          (answers: one threshold applied to two different scales)
+==============================================================================================
+ tau_acc  tau_auc  confirmed   Shell cov   single-family cov   median lead
+    0.65     0.65         193/19 = 0.158       12/19 = 0.632         0.263
+    0.65     0.70         193/19 = 0.158       12/19 = 0.632         0.211
+    0.65     0.75         233/23 = 0.130       15/23 = 0.652         0.263
+    0.70     0.65         193/19 = 0.158       11/19 = 0.579         0.263
+    0.70     0.70         193/19 = 0.158       11/19 = 0.579         0.211
+    0.70     0.75         233/23 = 0.130       14/23 = 0.609         0.211
+    0.75     0.65         214/21 = 0.190       10/21 = 0.476         0.263
+    0.75     0.70         214/21 = 0.190       10/21 = 0.476         0.211
+    0.75     0.75         254/25 = 0.160       13/25 = 0.520         0.263

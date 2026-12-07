@@ -1,0 +1,24 @@
+  k=2 subset [np.int64(6), np.int64(2)]: coverage 16/19, median WLT 0.316, full-pool surrogate alert rate 0.6559
+  k=2 subset [np.int64(1), np.int64(6)]: coverage 16/19, median WLT 0.368, full-pool surrogate alert rate 0.9467
+  k=2 subset [np.int64(5), np.int64(2)]: coverage 17/19, median WLT 0.368, full-pool surrogate alert rate 0.6506
+  k=2 subset [np.int64(2), np.int64(5)]: coverage 17/19, median WLT 0.368, full-pool surrogate alert rate 0.6506
+  k=2 subset [np.int64(4), np.int64(5)]: coverage 18/19, median WLT 0.289, full-pool surrogate alert rate 0.6009
+k=2: coverage mean 16.8 (range 16-18); median WLT 0.342; surrogate alert rate mean 0.7009 (range 0.6009-0.9467)
+
+  k=4 subset [np.int64(4), np.int64(2), np.int64(7), np.int64(1)]: coverage 10/19, median WLT 0.263, full-pool surrogate alert rate 0.3669
+  k=4 subset [np.int64(6), np.int64(1), np.int64(5), np.int64(3)]: coverage 10/19, median WLT 0.184, full-pool surrogate alert rate 0.1776
+  k=4 subset [np.int64(5), np.int64(1), np.int64(3), np.int64(6)]: coverage 10/19, median WLT 0.184, full-pool surrogate alert rate 0.1865
+  k=4 subset [np.int64(2), np.int64(3), np.int64(7), np.int64(1)]: coverage 9/19, median WLT 0.158, full-pool surrogate alert rate 0.2981
+  k=4 subset [np.int64(5), np.int64(6), np.int64(3), np.int64(4)]: coverage 14/19, median WLT 0.211, full-pool surrogate alert rate 0.1346
+k=4: coverage mean 10.6 (range 9-14); median WLT 0.200; surrogate alert rate mean 0.2327 (range 0.1346-0.3669)
+
+  k=6 subset [np.int64(1), np.int64(4), np.int64(0), np.int64(5), np.int64(2), np.int64(7)]: coverage 12/19, median WLT 0.237, full-pool surrogate alert rate 0.1397
+  k=6 subset [np.int64(7), np.int64(6), np.int64(0), np.int64(2), np.int64(1), np.int64(4)]: coverage 10/19, median WLT 0.289, full-pool surrogate alert rate 0.1733
+  k=6 subset [np.int64(1), np.int64(2), np.int64(0), np.int64(3), np.int64(5), np.int64(7)]: coverage 9/19, median WLT 0.158, full-pool surrogate alert rate 0.0849
+  k=6 subset [np.int64(6), np.int64(5), np.int64(1), np.int64(2), np.int64(3), np.int64(7)]: coverage 10/19, median WLT 0.158, full-pool surrogate alert rate 0.1317
+  k=6 subset [np.int64(2), np.int64(4), np.int64(6), np.int64(3), np.int64(7), np.int64(1)]: coverage 9/19, median WLT 0.158, full-pool surrogate alert rate 0.1517
+k=6: coverage mean 10.0 (range 9-12); median WLT 0.200; surrogate alert rate mean 0.1362 (range 0.0849-0.1733)
+
+  k=8 subset [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7)]: coverage 9/19, median WLT 0.158, full-pool surrogate alert rate 0.0190
+k=8: coverage mean 9.0 (range 9-9); median WLT 0.158; surrogate alert rate mean 0.0190 (range 0.0190-0.0190)
+

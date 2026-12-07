@@ -1,0 +1,24 @@
+Safety Shell, per-detector nominal 0.01, 2000 surrogates
+
+  experiment                    at 400   at 2000    ratio
+  FDA-radiography              0.01640   0.00450     3.64
+  FDA-histopathology           0.00640   0.00100     6.40
+  Linear-radiography           0.01580   0.00083    18.96
+  Linear-histopathology        0.00080   0.00044     1.80
+
+  MEAN                         0.00985   0.00169     5.81
+
+==============================================================
+  Shell at 2000 surrogates : 0.00169
+  family at 2000 surrogates: 0.00979   (measured, far_precision.out)
+  ratio family/shell      : 5.78
+==============================================================
+
+If the ratio is near 1, Section 5.5.2's matched comparison stands
+with both rates quoted as 0.010. If the Shell is materially stricter,
+the family is NOT operating at a matched rate and the comparison must
+be re-matched at the Shell's corrected rate or restated.
+
+Table 2's rows are 400-surrogate estimates. A systematic ratio here
+means the whole table needs recomputing at a higher surrogate count,
+not just the Shell row.

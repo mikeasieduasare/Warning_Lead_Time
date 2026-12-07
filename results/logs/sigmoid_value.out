@@ -1,0 +1,29 @@
+TEST 1  model comparison by AICc over 36 trajectories
+  Boltzmann 4PL                best in 13   within 2 AICc of best in 18
+  logistic 3P (floor=chance)   best in  2   within 2 AICc of best in  3
+  Weibull 4P                   best in 21   within 2 AICc of best in 22
+  quadratic 3P                 best in  0   within 2 AICc of best in  0
+  linear 2P                    best in  0   within 2 AICc of best in  0
+
+TEST 2  grid independence, 19 confirmed failures
+  fitted crossing in (alpha* - step, alpha*]: 15/19
+  fitted crossing within one step of alpha*: 19/19
+    FDA-radiography       ViT_B16     s0  alpha*=0.526  fitted=0.528
+    Linear-radiography    ResNet18    s0  alpha*=0.526  fitted=0.495
+    Linear-radiography    ResNet18    s1  alpha*=0.526  fitted=0.534
+    Linear-radiography    ResNet18    s2  alpha*=0.421  fitted=0.414
+    Linear-radiography    DenseNet121 s0  alpha*=0.474  fitted=0.428
+    Linear-radiography    DenseNet121 s1  alpha*=0.474  fitted=0.457
+    Linear-radiography    DenseNet121 s2  alpha*=0.474  fitted=0.463
+    Linear-radiography    ViT_B16     s0  alpha*=0.579  fitted=0.555
+    Linear-radiography    ViT_B16     s1  alpha*=0.526  fitted=0.525
+    Linear-radiography    ViT_B16     s2  alpha*=0.579  fitted=0.545
+    Linear-histopathology ResNet18    s0  alpha*=0.632  fitted=0.584
+    Linear-histopathology ResNet18    s1  alpha*=0.632  fitted=0.601
+    Linear-histopathology ResNet18    s2  alpha*=0.579  fitted=0.581
+    Linear-histopathology DenseNet121 s0  alpha*=0.632  fitted=0.580
+    Linear-histopathology DenseNet121 s1  alpha*=0.632  fitted=0.587
+    Linear-histopathology DenseNet121 s2  alpha*=0.526  fitted=0.526
+    Linear-histopathology ViT_B16     s0  alpha*=0.632  fitted=0.621
+    Linear-histopathology ViT_B16     s1  alpha*=0.632  fitted=0.587
+    Linear-histopathology ViT_B16     s2  alpha*=0.632  fitted=0.598

@@ -1,0 +1,13 @@
+  done FDA-radiography
+  done FDA-histopathology
+  done Linear-radiography
+  done Linear-histopathology
+GATES coverage [9, 3, 13, 15, 6] PASS; unshifted [0.107, 0.0, 0.499, 0.206] PASS; p0 [8, 3, 12, 14] PASS
+
+TABLE 7
+rule | coverage | median WLT | pool rate | unshifted rate | p0<=0.05 | median delay | never-failing runs alarmed | post-failure errors after warning
+family 0.010 | 9/19 | 0.158 | 0.019 (primary_B_avail.out) | 0.1073 | 8/9 | 0.474 (n=29) | 14/17 | 0.467
+Shell 0.100 | 3/19 | 0.105 | 0.022 (primary_B_avail.out) | 0.0002 | 3/3 | 0.632 (n=10) | 6/17 | 0.164
+CUSUM 0.005 | 13/19 | 0.211 | 0.021 (baselines_cusum_atc.out) | 0.4990 | 12/13 | 0.421 (n=35) | 17/17 | 0.686
+standardized 0.008 | 15/19 | 0.158 | 0.014 (calib_consistent_far008.out) | 0.2057 | 14/15 | 0.474 (n=36) | 17/17 | 0.773
+ATC | 6/19 | 0.053 | 0.008 (baselines_cusum_atc.out) | 0.0000 | 6/6 | 0.632 (n=15) | 5/17 | 0.328

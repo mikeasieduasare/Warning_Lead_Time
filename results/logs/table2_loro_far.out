@@ -1,0 +1,53 @@
+Table 2 per-detector false-alarm rates: POOLED (as published) vs LORO
+  per-detector nominal rate 0.01, 400 surrogates,
+  identical surrogates and seed on both sides; only calibration differs.
+
+FDA-radiography
+  detector                          pooled      LORO     change
+  AC1                               0.1225    0.1392    +0.0167
+  Mahalanobis                       0.0025    0.0075    +0.0050
+  Energy                            0.0025    0.0042    +0.0017
+  MCDropout                         0.0025    0.0147    +0.0122
+  SingleFamilyRepresentation        0.0075    0.0258    +0.0183
+  SafetyShell                       0.0000    0.0019    +0.0019
+
+FDA-histopathology
+  detector                          pooled      LORO     change
+  AC1                               0.0275    0.0467    +0.0192
+  Mahalanobis                       0.0000    0.0008    +0.0008
+  Energy                            0.0025    0.0042    +0.0017
+  MCDropout                         0.0000    0.0067    +0.0067
+  SingleFamilyRepresentation        0.0025    0.0117    +0.0092
+  SafetyShell                       0.0000    0.0000    +0.0000
+
+Linear-radiography
+  detector                          pooled      LORO     change
+  AC1                               0.0300    0.0642    +0.0342
+  Mahalanobis                       0.0025    0.0075    +0.0050
+  Energy                            0.0025    0.0044    +0.0019
+  MCDropout                         0.0000    0.0172    +0.0172
+  SingleFamilyRepresentation        0.0050    0.0292    +0.0242
+  SafetyShell                       0.0025    0.0008    -0.0017
+
+Linear-histopathology
+  detector                          pooled      LORO     change
+  AC1                               0.0125    0.0269    +0.0144
+  Mahalanobis                       0.0025    0.0075    +0.0050
+  Energy                            0.0075    0.0000    -0.0075
+  MCDropout                         0.0100    0.0050    -0.0050
+  SingleFamilyRepresentation        0.0175    0.0125    -0.0050
+  SafetyShell                       0.0000    0.0011    +0.0011
+
+===============================================================
+  MEAN across experiments           pooled      LORO     change
+  AC1                               0.0481    0.0692    +0.0211
+  Mahalanobis                       0.0019    0.0058    +0.0040
+  Energy                            0.0037    0.0032    -0.0006
+  MCDropout                         0.0031    0.0109    +0.0078
+  SingleFamilyRepresentation        0.0081    0.0198    +0.0117
+  SafetyShell                       0.0006    0.0010    +0.0003
+===============================================================
+
+The LORO column is the one comparable to the Shell's LORO rate.
+Report it as Table 2, and state which calibration each number uses.
+exit=0

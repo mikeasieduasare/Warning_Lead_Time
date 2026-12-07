@@ -1,0 +1,66 @@
+  done FDA-radiography
+  done FDA-histopathology
+  done Linear-radiography
+  done Linear-histopathology
+
+ALL RULES, STREAM-CALIBRATED ON UNSHIFTED STREAMS (held-out run's own streams for the rate)
+
+family
+   target  unshifted rate  coverage  median WLT  after a*
+    0.001          0.2422    16/19       0.289         3
+    0.002          0.2456    18/19       0.263         1
+    0.005          0.2549    18/19       0.263         1
+    0.010          0.2674    18/19       0.263         1
+    0.020          0.2842    18/19       0.263         1
+    0.050          0.3131    18/19       0.263         1
+    0.100          0.3557    18/19       0.263         1
+
+shell
+   target  unshifted rate  coverage  median WLT  after a*
+    0.010          0.0033    13/19       0.158         4
+    0.020          0.0070    15/19       0.158         4
+    0.050          0.0164    18/19       0.158         1
+    0.100          0.0374    18/19       0.211         1
+    0.200          0.1287    18/19       0.211         1
+    0.400          0.3461    19/19       0.211         0
+
+cusum
+   target  unshifted rate  coverage  median WLT  after a*
+    0.001          0.2597    12/19       0.263         6
+    0.002          0.2645    13/19       0.263         5
+    0.005          0.2721    14/19       0.263         4
+    0.010          0.2822    14/19       0.263         4
+    0.020          0.2966    15/19       0.263         3
+    0.050          0.3178    15/19       0.263         3
+    0.100          0.3517    15/19       0.263         3
+
+std_traj
+   target  unshifted rate  coverage  median WLT  after a*
+    0.002          0.0099     8/19       0.105         9
+    0.005          0.0226     9/19       0.105        10
+    0.010          0.0353     9/19       0.158        10
+    0.020          0.0607    11/19       0.158         8
+    0.050          0.1378    15/19       0.105         4
+    0.100          0.2644    16/19       0.158         3
+
+std_val
+   target  unshifted rate  coverage  median WLT  after a*
+    0.001          0.0029    19/19       0.368         0
+    0.002          0.0068    19/19       0.368         0
+    0.005          0.0182    19/19       0.368         0
+    0.010          0.0312    19/19       0.368         0
+    0.020          0.0586    19/19       0.368         0
+    0.050          0.1427    19/19       0.368         0
+    0.100          0.2657    19/19       0.421         0
+
+cusum_val
+   target  unshifted rate  coverage  median WLT  after a*
+    0.001          0.0031    19/19       0.368         0
+    0.002          0.0058    19/19       0.368         0
+    0.005          0.0191    19/19       0.368         0
+    0.010          0.0326    19/19       0.368         0
+    0.020          0.0592    19/19       0.368         0
+    0.050          0.1435    19/19       0.368         0
+    0.100          0.2610    19/19       0.421         0
+
+wrote streamcal_all.json

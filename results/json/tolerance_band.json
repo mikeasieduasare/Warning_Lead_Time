@@ -1,0 +1,272 @@
+{
+ "family": [
+  {
+   "a_tol": 0.0,
+   "coverage": 18,
+   "median_wlt": 0.26315789473684215,
+   "nonfailing": 15,
+   "median_alarm": 0.3157894736842105,
+   "unshifted_rate": 0.26569444444444446,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": -0.05263157894736836
+  },
+  {
+   "a_tol": 0.05263157894736842,
+   "coverage": 18,
+   "median_wlt": 0.26315789473684215,
+   "nonfailing": 15,
+   "median_alarm": 0.3157894736842105,
+   "unshifted_rate": 0.26006944444444446,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": 0.0
+  },
+  {
+   "a_tol": 0.10526315789473684,
+   "coverage": 18,
+   "median_wlt": 0.23684210526315794,
+   "nonfailing": 14,
+   "median_alarm": 0.3157894736842105,
+   "unshifted_rate": 0.23229166666666665,
+   "below": 5,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": 0.052631578947368474
+  },
+  {
+   "a_tol": 0.15789473684210525,
+   "coverage": 17,
+   "median_wlt": 0.2631578947368421,
+   "nonfailing": 14,
+   "median_alarm": 0.3684210526315789,
+   "unshifted_rate": 0.16756944444444444,
+   "below": 3,
+   "alarms_failed": 18,
+   "max_wlt_minus_bound": 0.10526315789473689
+  },
+  {
+   "a_tol": 0.21052631578947367,
+   "coverage": 16,
+   "median_wlt": 0.2368421052631579,
+   "nonfailing": 15,
+   "median_alarm": 0.3684210526315789,
+   "unshifted_rate": 0.11451388888888887,
+   "below": 2,
+   "alarms_failed": 18,
+   "max_wlt_minus_bound": 0.1578947368421053
+  },
+  {
+   "a_tol": 0.2631578947368421,
+   "coverage": 13,
+   "median_wlt": 0.21052631578947367,
+   "nonfailing": 15,
+   "median_alarm": 0.4473684210526315,
+   "unshifted_rate": 0.1173611111111111,
+   "below": 2,
+   "alarms_failed": 17,
+   "max_wlt_minus_bound": 0.21052631578947373
+  },
+  {
+   "a_tol": 0.3157894736842105,
+   "coverage": 9,
+   "median_wlt": 0.1578947368421053,
+   "nonfailing": 13,
+   "median_alarm": 0.47368421052631576,
+   "unshifted_rate": 0.10958333333333334,
+   "below": 2,
+   "alarms_failed": 16,
+   "max_wlt_minus_bound": 0.2631578947368421
+  },
+  {
+   "a_tol": 0.3684210526315789,
+   "coverage": 9,
+   "median_wlt": 0.10526315789473689,
+   "nonfailing": 13,
+   "median_alarm": 0.5263157894736842,
+   "unshifted_rate": 0.06673611111111111,
+   "below": 2,
+   "alarms_failed": 15,
+   "max_wlt_minus_bound": 0.21052631578947367
+  }
+ ],
+ "std_val": [
+  {
+   "a_tol": 0.0,
+   "coverage": 19,
+   "median_wlt": 0.3684210526315789,
+   "nonfailing": 17,
+   "median_alarm": 0.21052631578947367,
+   "unshifted_rate": 0.033819444444444444,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": -0.10526315789473684
+  },
+  {
+   "a_tol": 0.05263157894736842,
+   "coverage": 19,
+   "median_wlt": 0.3684210526315789,
+   "nonfailing": 17,
+   "median_alarm": 0.21052631578947367,
+   "unshifted_rate": 0.00875,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": -0.05263157894736842
+  },
+  {
+   "a_tol": 0.10526315789473684,
+   "coverage": 19,
+   "median_wlt": 0.3157894736842105,
+   "nonfailing": 17,
+   "median_alarm": 0.2631578947368421,
+   "unshifted_rate": 0.005277777777777778,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": -0.05263157894736842
+  },
+  {
+   "a_tol": 0.15789473684210525,
+   "coverage": 19,
+   "median_wlt": 0.2631578947368421,
+   "nonfailing": 17,
+   "median_alarm": 0.3157894736842105,
+   "unshifted_rate": 0.0040277777777777786,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": -0.05263157894736842
+  },
+  {
+   "a_tol": 0.21052631578947367,
+   "coverage": 18,
+   "median_wlt": 0.2631578947368421,
+   "nonfailing": 17,
+   "median_alarm": 0.3684210526315789,
+   "unshifted_rate": 0.0020833333333333333,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": -0.05263157894736842
+  },
+  {
+   "a_tol": 0.2631578947368421,
+   "coverage": 16,
+   "median_wlt": 0.21052631578947367,
+   "nonfailing": 17,
+   "median_alarm": 0.42105263157894735,
+   "unshifted_rate": 0.0005555555555555554,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": 0.0
+  },
+  {
+   "a_tol": 0.3157894736842105,
+   "coverage": 14,
+   "median_wlt": 0.15789473684210525,
+   "nonfailing": 17,
+   "median_alarm": 0.47368421052631576,
+   "unshifted_rate": 0.0001388888888888889,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": 0.0
+  },
+  {
+   "a_tol": 0.3684210526315789,
+   "coverage": 10,
+   "median_wlt": 0.10526315789473684,
+   "nonfailing": 17,
+   "median_alarm": 0.5263157894736842,
+   "unshifted_rate": 6.944444444444444e-05,
+   "below": 0,
+   "alarms_failed": 17,
+   "max_wlt_minus_bound": 0.0
+  }
+ ],
+ "shell": [
+  {
+   "a_tol": 0.0,
+   "coverage": 13,
+   "median_wlt": 0.15789473684210525,
+   "nonfailing": 12,
+   "median_alarm": 0.47368421052631576,
+   "unshifted_rate": 0.003472222222222222,
+   "below": 0,
+   "alarms_failed": 19,
+   "max_wlt_minus_bound": -0.2631578947368421
+  },
+  {
+   "a_tol": 0.05263157894736842,
+   "coverage": 12,
+   "median_wlt": 0.15789473684210525,
+   "nonfailing": 14,
+   "median_alarm": 0.47368421052631576,
+   "unshifted_rate": 0.0028472222222222223,
+   "below": 0,
+   "alarms_failed": 16,
+   "max_wlt_minus_bound": -0.21052631578947367
+  },
+  {
+   "a_tol": 0.10526315789473684,
+   "coverage": 12,
+   "median_wlt": 0.15789473684210525,
+   "nonfailing": 12,
+   "median_alarm": 0.5,
+   "unshifted_rate": 0.0025694444444444445,
+   "below": 0,
+   "alarms_failed": 16,
+   "max_wlt_minus_bound": -0.15789473684210525
+  },
+  {
+   "a_tol": 0.15789473684210525,
+   "coverage": 11,
+   "median_wlt": 0.15789473684210525,
+   "nonfailing": 13,
+   "median_alarm": 0.5,
+   "unshifted_rate": 0.0025000000000000005,
+   "below": 0,
+   "alarms_failed": 15,
+   "max_wlt_minus_bound": -0.15789473684210525
+  },
+  {
+   "a_tol": 0.21052631578947367,
+   "coverage": 11,
+   "median_wlt": 0.10526315789473684,
+   "nonfailing": 13,
+   "median_alarm": 0.5263157894736842,
+   "unshifted_rate": 0.0011111111111111111,
+   "below": 0,
+   "alarms_failed": 14,
+   "max_wlt_minus_bound": -0.15789473684210525
+  },
+  {
+   "a_tol": 0.2631578947368421,
+   "coverage": 9,
+   "median_wlt": 0.10526315789473684,
+   "nonfailing": 11,
+   "median_alarm": 0.5789473684210527,
+   "unshifted_rate": 0.0009722222222222223,
+   "below": 0,
+   "alarms_failed": 15,
+   "max_wlt_minus_bound": -0.10526315789473684
+  },
+  {
+   "a_tol": 0.3157894736842105,
+   "coverage": 4,
+   "median_wlt": 0.13157894736842105,
+   "nonfailing": 12,
+   "median_alarm": 0.6842105263157894,
+   "unshifted_rate": 0.0009027777777777778,
+   "below": 0,
+   "alarms_failed": 12,
+   "max_wlt_minus_bound": -0.05263157894736842
+  },
+  {
+   "a_tol": 0.3684210526315789,
+   "coverage": 3,
+   "median_wlt": 0.10526315789473689,
+   "nonfailing": 12,
+   "median_alarm": 0.7368421052631579,
+   "unshifted_rate": 0.00041666666666666664,
+   "below": 0,
+   "alarms_failed": 12,
+   "max_wlt_minus_bound": 0.0
+  }
+ ]
+}

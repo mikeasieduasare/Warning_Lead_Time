@@ -1,0 +1,4 @@
+Family false-alarm rate on the Table 2 estimator (per-run seeds),
+400 surrogates, offsets [0, 100, 200, 300].
+
+  scheme       nominal       FAR       sd      cov    lead

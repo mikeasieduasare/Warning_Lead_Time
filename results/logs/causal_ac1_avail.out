@@ -1,0 +1,28 @@
+=== ALARM-AVAILABILITY RUN of analysis_causal_ac1.py ===
+CHECK stored ac1_detrended = two-sided recompute (max abs diff 3.6e-05)
+  refit: median correlation with stored two-sided AC1 across 36 runs 0.407
+  onesided: median correlation with stored two-sided AC1 across 36 runs 0.084
+
+=== STORED (two-sided detrend, as published) ===
+  per-detector 0.05: Safety Shell warned 3/19 (median lead 0.105); AC1 alone warned 3/19
+  per-detector 0.10: Safety Shell warned 3/19 (median lead 0.105); AC1 alone warned 3/19
+    Shell-warned: FDA-radiography ViT_B16 s0 (0.105), Linear-histopathology DenseNet121 s2 (0.105), Linear-radiography ViT_B16 s2 (0.211)
+  pre-failure AC1 slope positive: 10/19; two-sided sign test p 1.000
+  calibration-pool surrogate alert rate, per-detector 0.05: AC1 0.0937  Safety Shell 0.0099
+  calibration-pool surrogate alert rate, per-detector 0.10: AC1 0.0972  Safety Shell 0.0218
+
+=== CAUSAL: refit on levels 0..t ===
+  per-detector 0.05: Safety Shell warned 2/19 (median lead 0.289); AC1 alone warned 2/19
+  per-detector 0.10: Safety Shell warned 2/19 (median lead 0.289); AC1 alone warned 2/19
+    Shell-warned: Linear-histopathology ViT_B16 s2 (0.368), Linear-radiography ViT_B16 s2 (0.211)
+  pre-failure AC1 slope positive: 7/19; two-sided sign test p 0.359
+  calibration-pool surrogate alert rate, per-detector 0.05: AC1 0.1156  Safety Shell 0.0149
+  calibration-pool surrogate alert rate, per-detector 0.10: AC1 0.1169  Safety Shell 0.0291
+
+=== CAUSAL: one-sided Gaussian trend ===
+  per-detector 0.05: Safety Shell warned 3/19 (median lead 0.263); AC1 alone warned 3/19
+  per-detector 0.10: Safety Shell warned 3/19 (median lead 0.263); AC1 alone warned 3/19
+    Shell-warned: FDA-radiography ViT_B16 s0 (0.263), Linear-histopathology ViT_B16 s2 (0.368), Linear-radiography ViT_B16 s2 (0.211)
+  pre-failure AC1 slope positive: 1/19; two-sided sign test p 0.000
+  calibration-pool surrogate alert rate, per-detector 0.05: AC1 0.0403  Safety Shell 0.0055
+  calibration-pool surrogate alert rate, per-detector 0.10: AC1 0.0435  Safety Shell 0.0105

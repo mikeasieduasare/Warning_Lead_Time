@@ -1,0 +1,16 @@
+family operating curve, false-alarm rates recomputed on the
+Table 2 code path (analysis_table2_regenerate.py, per-run seeds),
+400 surrogates, 3 seed offsets.
+
+    nominal        FAR        sd                range   coverage
+      0.005    0.01074   0.00092      0.00972-0.01153      11/19
+      0.006    0.01074   0.00092      0.00972-0.01153      11/19
+      0.010    0.01917   0.00064      0.01861-0.01986      11/19
+      0.050    0.10868   0.00423      0.10507-0.11333      14/19
+      0.100    0.22583   0.00207      0.22410-0.22813      15/19
+      0.200    0.45160   0.00253      0.44868-0.45306      17/19
+      0.400    0.76356   0.00091      0.76271-0.76451      17/19
+
+Coverage is carried over from the published curve outputs: it is
+computed from onset timings against the Critical Failure Point and
+involves no surrogates, so the estimator change does not touch it.

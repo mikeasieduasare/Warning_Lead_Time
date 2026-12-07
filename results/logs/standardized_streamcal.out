@@ -1,0 +1,14 @@
+  done FDA-radiography
+  done FDA-histopathology
+  done Linear-radiography
+  done Linear-histopathology
+
+STANDARDIZED, stream-level out-of-sample calibration (per-detector target; family = earliest of 3)
+   target  unshifted alarm rate  coverage  median WLT  alarmed only after a*
+    0.002                0.0099     8/19       0.105                      9
+    0.005                0.0226     9/19       0.105                     10
+    0.010                0.0353     9/19       0.158                     10
+    0.020                0.0607    11/19       0.158                      8
+    0.050                0.1378    15/19       0.105                      4
+
+For comparison (unshifted alarm rate, coverage): representation family point A 0.085, 9/19; point B 0.107, 9/19; per-detector 0.05 0.154, 13/19; CUSUM 0.005 0.499, 13/19; standardized in-sample 0.206, 15/19; Safety Shell 0.0002, 3/19 (null_alpha0.out).

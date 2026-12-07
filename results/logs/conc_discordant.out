@@ -1,0 +1,49 @@
+====================================================================================================
+Linear-radiography  metric=accuracy   pool sizes {'conc-0': 47, 'conc-1': 48, 'disc-0': 25, 'disc-1': 95}
+  largest balanced subset drawable from BOTH pools: 25 per class (n=50)
+====================================================================================================
+run                                  concordant a*                 discordant a*       shift
+DenseNet121_seed0          0.895[0.158,0.947] c81%        0.211[0.211,0.211] c0%      +0.684
+DenseNet121_seed1          0.632[0.421,0.761] c92%        0.105[0.105,0.105] c0%      +0.526
+DenseNet121_seed2           0.368[0.316,0.632] c0%        0.211[0.211,0.211] c0%      +0.158
+ResNet18_seed0             0.895[0.432,0.947] c97%        0.263[0.211,0.263] c0%      +0.632
+ResNet18_seed1               never crossed (c100%)        0.316[0.263,0.316] c0%   disc only
+ResNet18_seed2              0.316[0.263,0.368] c0%        0.263[0.263,0.263] c0%      +0.053
+ViT_B16_seed0              0.842[0.842,0.842] c97%        0.316[0.316,0.316] c0%      +0.526
+ViT_B16_seed1                never crossed (c100%)        0.263[0.263,0.263] c0%   disc only
+ViT_B16_seed2                never crossed (c100%)        0.263[0.211,0.263] c0%   disc only
+
+====================================================================================================
+Linear-histopathology  metric=AUROC   pool sizes {'conc-0': 65, 'conc-1': 112, 'disc-0': 163, 'disc-1': 60}
+  largest balanced subset drawable from BOTH pools: 60 per class (n=120)
+====================================================================================================
+run                                  concordant a*                 discordant a*       shift
+DenseNet121_seed0           0.684[0.632,0.684] c0%        0.526[0.526,0.579] c0%      +0.158
+DenseNet121_seed1           0.842[0.684,0.895] c6%        0.526[0.526,0.579] c0%      +0.316
+DenseNet121_seed2           0.789[0.684,0.895] c0%        0.474[0.474,0.526] c0%      +0.316
+ResNet18_seed0              0.737[0.684,0.789] c0%        0.526[0.526,0.579] c0%      +0.211
+ResNet18_seed1              0.737[0.684,0.789] c0%        0.579[0.526,0.579] c0%      +0.158
+ResNet18_seed2              0.842[0.737,0.895] c2%        0.526[0.526,0.579] c0%      +0.316
+ViT_B16_seed0               0.632[0.632,0.684] c0%        0.632[0.632,0.684] c0%      +0.000
+ViT_B16_seed1               0.632[0.579,0.632] c0%        0.632[0.579,0.632] c0%      +0.000
+ViT_B16_seed2               0.632[0.632,0.684] c0%        0.632[0.632,0.684] c0%      +0.000
+
+====================================================================================================
+FDA-radiography  metric=accuracy   pool sizes {'conc-0': 47, 'conc-1': 48, 'disc-0': 25, 'disc-1': 95}
+  largest balanced subset drawable from BOTH pools: 25 per class (n=50)
+====================================================================================================
+run                                  concordant a*                 discordant a*       shift
+DenseNet121_seed0          0.842[0.737,0.895] c87%       0.947[0.779,0.947] c99%      -0.105
+DenseNet121_seed1          0.947[0.737,0.947] c88%       0.789[0.684,0.947] c14%      +0.158
+DenseNet121_seed2          0.947[0.789,0.947] c82%       0.895[0.842,0.895] c85%      +0.053
+ResNet18_seed0             0.895[0.763,0.947] c62%        0.947[0.947,0.947] c0%      -0.053
+ResNet18_seed1             0.737[0.703,0.737] c98%       0.947[0.842,0.947] c88%      -0.211
+ResNet18_seed2             0.737[0.579,0.947] c92%       0.947[0.789,0.947] c42%      -0.211
+ViT_B16_seed0               0.789[0.579,0.895] c0%        0.579[0.524,0.684] c0%      +0.211
+ViT_B16_seed1              0.842[0.842,0.895] c72%        0.684[0.526,0.895] c2%      +0.158
+ViT_B16_seed2              0.947[0.832,0.947] c97%       0.737[0.632,0.737] c98%      +0.211
+
+'shift' = median concordant alpha* minus median discordant alpha*.
+Positive => failure arrives LATER when the label is guaranteed valid,
+i.e. part of the measured failure was label corruption rather than
+loss of model capability.

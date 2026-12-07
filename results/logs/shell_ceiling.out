@@ -1,0 +1,29 @@
+DYNAMICAL FAMILY (AC1) coverage of confirmed failures
+  serial_dependence=True  (as published) : 3/19
+  serial_dependence=False                : 0/19
+
+  warned set, serial_dependence=True:
+    ('FDA-radiography', 'ViT_B16', 0)
+    ('Linear-histopathology', 'DenseNet121', 2)
+    ('Linear-radiography', 'ViT_B16', 2)
+
+  published Shell warned set:
+    ('FDA-radiography', 'ViT_B16', 0)
+    ('Linear-histopathology', 'DenseNet121', 2)
+    ('Linear-radiography', 'ViT_B16', 2)
+
+  identical to the Shell's warned set: True
+
+==========================================================================
+  The Shell's warned set IS the dynamical family's warned set.
+  The dynamical family is the binding constraint in every case, so
+  Shell coverage is capped at 3/19 no matter how good the
+  representation detector becomes. Improving the representation side
+  raises single-family coverage only, and WIDENS the reported gap.
+  The published 3 vs 11 is therefore a LOWER BOUND on that gap.
+==========================================================================
+
+  NOTE the serial_dependence flag: with it off, AC1 warns in
+  0/19. The entire dynamical contribution rests on that
+  correction. It is the right choice for an autocorrelation statistic,
+  but it must be stated explicitly in Methods, not left implicit.

@@ -1,0 +1,13 @@
+VALIDATION at the published operating point (per-detector 0.01)
+  reconstructed : 11/19  median lead 0.211
+  published     : 11/19  median lead 0.211
+  PASSED
+
+Single representation family operating curve (2000 surrogates, LORO)
+  nominal   family FAR          coverage  median lead
+    0.002       0.0000      9/19 = 0.474        0.211
+
+Compare against the Shell curve in shell_system_matched.out /
+shell_extended.out at the SAME achieved false-alarm rate, not the same
+nominal rate -- the two rules convert nominal to achieved differently.
+exit=0

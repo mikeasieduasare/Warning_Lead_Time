@@ -1,0 +1,15 @@
+Surrogate-count sensitivity, ONE code path (analysis_table2_loro_far.rates), seed=0 throughout.
+Only n_surrogates varies.
+
+Safety Shell, per-detector nominal 0.01
+  experiment                       n=400      n=2000    ratio
+  FDA-radiography                0.00194     0.00450     0.43
+  FDA-histopathology             0.00000     0.00100     0.00
+  Linear-radiography             0.00083     0.00083     1.00
+  Linear-histopathology          0.00111     0.00044     2.50
+  MEAN                           0.00097     0.00169     0.57
+
+Representation family, per-detector nominal 0.006
+  experiment                       n=400      n=2000    ratio
+  FDA-radiography                0.01722     0.01189     1.45
+  FDA-histopathology             0.00167     0.00444     0.38

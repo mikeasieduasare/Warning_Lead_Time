@@ -1,0 +1,89 @@
+{
+ "fixed_1": {
+  "caught": 1.0,
+  "warned": 19,
+  "routed_failed": 0.8289473684210527,
+  "routed_nonfailing": 0.7588235294117647,
+  "routed_error_share": 0.2567975567190227
+ },
+ "fixed_2": {
+  "caught": 1.0,
+  "warned": 19,
+  "routed_failed": 0.8157894736842105,
+  "routed_nonfailing": 0.7441176470588236,
+  "routed_error_share": 0.2593339253996448
+ },
+ "fixed_3": {
+  "caught": 1.0,
+  "warned": 19,
+  "routed_failed": 0.7763157894736842,
+  "routed_nonfailing": 0.7147058823529412,
+  "routed_error_share": 0.26620817843866174
+ },
+ "fixed_4": {
+  "caught": 1.0,
+  "warned": 19,
+  "routed_failed": 0.7263157894736841,
+  "routed_nonfailing": 0.6735294117647059,
+  "routed_error_share": 0.2752623762376238
+ },
+ "fixed_5": {
+  "caught": 1.0,
+  "warned": 18,
+  "routed_failed": 0.6710526315789473,
+  "routed_nonfailing": 0.6352941176470589,
+  "routed_error_share": 0.2842569002123142
+ },
+ "fixed_6": {
+  "caught": 0.9792255604496746,
+  "warned": 16,
+  "routed_failed": 0.6026315789473685,
+  "routed_nonfailing": 0.5882352941176472,
+  "routed_error_share": 0.2945804195804196
+ },
+ "fixed_7": {
+  "caught": 0.9101636973243048,
+  "warned": 14,
+  "routed_failed": 0.5289473684210527,
+  "routed_nonfailing": 0.5441176470588235,
+  "routed_error_share": 0.30172279792746115
+ },
+ "fixed_8": {
+  "caught": 0.7952139898757478,
+  "warned": 10,
+  "routed_failed": 0.4184210526315789,
+  "routed_nonfailing": 0.47941176470588237,
+  "routed_error_share": 0.30930124223602484
+ },
+ "design_q0.8": {
+  "caught": 0.8095128525409243,
+  "warned": 13,
+  "routed_failed": 0.47368421052631576,
+  "routed_nonfailing": 0.5441176470588235,
+  "routed_error_share": 0.29547260273972603,
+  "bands": {
+   "0.3157894736842105": 31,
+   "0.3684210526315789": 5
+  }
+ },
+ "design_q0.9": {
+  "caught": 0.9101636973243048,
+  "warned": 14,
+  "routed_failed": 0.5289473684210527,
+  "routed_nonfailing": 0.5441176470588235,
+  "routed_error_share": 0.30172279792746115,
+  "bands": {
+   "0.3157894736842105": 36
+  }
+ },
+ "design_q0.95": {
+  "caught": 0.9792255604496746,
+  "warned": 16,
+  "routed_failed": 0.6026315789473685,
+  "routed_nonfailing": 0.5882352941176472,
+  "routed_error_share": 0.2945804195804196,
+  "bands": {
+   "0.2631578947368421": 36
+  }
+ }
+}

@@ -1,0 +1,17 @@
+confirmed failures at tau 0.80: FDA 13, linear 18, total 31
+GATE all-experiment Shell 0.05 2/31, family B 16/31: PASS
+  family 0.010         FDA    warned 11/13  median WLT 0.421
+  family 0.010         Linear warned  5/18  median WLT 0.158
+  Shell 0.050          FDA    warned  1/13  median WLT 0.263
+  Shell 0.050          Linear warned  1/18  median WLT 0.053
+  Shell 0.100          FDA    warned  2/13  median WLT 0.158
+  Shell 0.100          Linear warned  2/18  median WLT 0.053
+  CUSUM 0.005          FDA    warned 13/13  median WLT 0.316
+  CUSUM 0.005          Linear warned  8/18  median WLT 0.158
+  standardized 0.008   FDA    warned 12/13  median WLT 0.368
+  standardized 0.008   Linear warned  9/18  median WLT 0.053
+per experiment (warned / failed):
+  FDA-radiography         7 failures  family 0.010 6  Shell 0.050 1  Shell 0.100 2  CUSUM 0.005 7  standardized 0.008 6
+  FDA-histopathology      6 failures  family 0.010 5  Shell 0.050 0  Shell 0.100 0  CUSUM 0.005 6  standardized 0.008 6
+  Linear-radiography      9 failures  family 0.010 0  Shell 0.050 1  Shell 0.100 1  CUSUM 0.005 2  standardized 0.008 0
+  Linear-histopathology   9 failures  family 0.010 5  Shell 0.050 0  Shell 0.100 1  CUSUM 0.005 6  standardized 0.008 9

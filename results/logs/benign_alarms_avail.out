@@ -1,0 +1,19 @@
+=== ALARM-AVAILABILITY RUN of analysis_benign_alarms.py ===
+non-failing runs: 17
+  family per-detector 0.005: warned  9/19  non-failing runs alarmed 14/17
+  family per-detector 0.006: warned  9/19  non-failing runs alarmed 14/17
+  family per-detector 0.010: warned  9/19  non-failing runs alarmed 14/17
+  family per-detector 0.050: warned 13/19  non-failing runs alarmed 15/17
+  family per-detector 0.100: warned 14/19  non-failing runs alarmed 16/17
+  family per-detector 0.200: warned 16/19  non-failing runs alarmed 16/17
+  family per-detector 0.400: warned 18/19  non-failing runs alarmed 16/17
+  Shell  per-detector 0.010: warned  2/19  non-failing runs alarmed  6/17
+  Shell  per-detector 0.020: warned  2/19  non-failing runs alarmed  6/17
+  Shell  per-detector 0.050: warned  3/19  non-failing runs alarmed  6/17
+  Shell  per-detector 0.100: warned  3/19  non-failing runs alarmed  6/17
+  Shell  per-detector 0.150: warned  3/19  non-failing runs alarmed  6/17
+  Shell  per-detector 0.200: warned  3/19  non-failing runs alarmed  6/17
+  Shell  per-detector 0.300: warned  4/19  non-failing runs alarmed  6/17
+  Shell  per-detector 0.400: warned  4/19  non-failing runs alarmed  9/17
+  Shell  per-detector 0.600: warned  6/19  non-failing runs alarmed 13/17
+  Shell  per-detector 0.800: warned  9/19  non-failing runs alarmed 15/17

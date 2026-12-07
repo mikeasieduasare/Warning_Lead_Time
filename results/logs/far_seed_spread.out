@@ -1,0 +1,21 @@
+SafetyShell at per-detector 0.01, 400 surrogates.
+Only the surrogate seed varies. Spread across seeds = estimator
+uncertainty at this surrogate count.
+
+  experiment                     seed 1     seed 2     seed 3     seed 4
+  FDA-radiography               0.00639    0.00056    0.00222    0.00472
+  FDA-histopathology            0.00111    0.00000    0.00111    0.00083
+  Linear-radiography            0.00306    0.00222    0.00194    0.00056
+  Linear-histopathology         0.00000    0.00000    0.00222    0.00000
+  MEAN                          0.00264    0.00069    0.00187    0.00153
+
+======================================================================
+  across-seed mean   : 0.00168
+  across-seed sd     : 0.00081
+  across-seed range  : 0.00069 to 0.00264  (spread 0.00194)
+  gap to be resolved : 0.00060  (0.0105 family vs 0.0099 shell)
+======================================================================
+
+If the spread exceeds 0.00060, Section 5.5.2 cannot claim an
+ordering between the two rates, and Table 2 should not print four
+decimal places for cells of this magnitude.

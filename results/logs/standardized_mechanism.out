@@ -1,0 +1,17 @@
+A/B. Threshold position and per-level exceedance (standardized, per-detector 0.008)
+  Mahalanobis  threshold median 2.09 (range 1.77 to 2.23); pool max median 2.09; share above threshold: pool (in-sample) 0.0143, unshifted post-baseline (out-of-sample) 0.0643
+  Energy       threshold median 1.90 (range 1.63 to 2.20); pool max median 1.93; share above threshold: pool (in-sample) 0.0126, unshifted post-baseline (out-of-sample) 0.0751
+  MCDropout    threshold median 2.01 (range 1.90 to 2.29); pool max median 2.04; share above threshold: pool (in-sample) 0.0139, unshifted post-baseline (out-of-sample) 0.0680
+  in-sample bound: |z| <= sqrt(7) = 2.65 for 8 values standardized with ddof 0
+
+C. Pure Gaussian simulation (no data): per replicate, 8 calibration runs and new test streams, 20 iid N(0,1) levels
+  exact procedure (in-sample pool, alarms anywhere)    realized rate on new streams 0.086 (target 0.008); three independent detectors about 0.237
+  in-sample pool, alarms from level 9 as applied       realized rate on new streams 0.096 (target 0.008); three independent detectors about 0.262
+  out-of-sample pool (levels 9 on of other runs)       realized rate on new streams 0.040 (target 0.008); three independent detectors about 0.115
+
+D. Counterfactual: thresholds calibrated on OUT-OF-SAMPLE z (other runs' unshifted streams, levels 9 on)
+  per-detector 0.008: unshifted alarm rate 0.065; coverage 9/19; median WLT 0.158
+  per-detector 0.002: unshifted alarm rate 0.023; coverage 8/19; median WLT 0.105
+  (for reference, in-sample calibration at 0.008: unshifted 0.206, coverage 15/19)
+
+C4. Stream-level calibration (whole out-of-sample streams, within-stream dependence kept): realized rate 0.0080 (target 0.008)

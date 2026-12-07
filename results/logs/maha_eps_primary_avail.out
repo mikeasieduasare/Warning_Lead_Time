@@ -1,0 +1,46 @@
+=== ALARM-AVAILABILITY RUN of analysis_maha_eps_primary.py ===
+Mahalanobis epsilon stress test on PRIMARY threshold seeding, per-detector 0.010
+
+GATE thresholds identical to primary analysis (36 folds x 3): PASS
+GATE baseline coverage 9/19 (expect 11/19): FAIL
+baseline median lead 0.158
+
+======================================================================================
+PART 2   global rescaling: d^2_eps' = (eps0/eps') * d^2_eps0
+  exact in the null-dominated limit; tests the code for hidden absolute constants
+======================================================================================
+       eps      factor          coverage   median lead
+     1e-06           1      9/19 = 0.474         0.158   <- published
+     1e-09       1e+03      9/19 = 0.474         0.158
+     1e-08         100      9/19 = 0.474         0.158
+     1e-07          10      9/19 = 0.474         0.158
+     1e-05         0.1      9/19 = 0.474         0.158
+     1e-04        0.01      9/19 = 0.474         0.158
+     1e-03       0.001      9/19 = 0.474         0.158
+
+  INVARIANT across six orders of magnitude.
+
+======================================================================================
+PART 3   adversarial per-image in-span fraction f(x) ~ U(0, f_max)
+  d^2_eps'(x) = S(x) * [ f(x) + (1 - f(x)) * eps0/eps' ]
+  f varies independently per image, which is far rougher than reality
+======================================================================================
+   f_max       eps       coverage range over repeats     warned (min..max)
+    0.01     1e-09                      9/19 = 0.474                  9..9
+    0.01     1e-07                      9/19 = 0.474                  9..9
+    0.01     1e-05                      9/19 = 0.474                  9..9
+    0.01     1e-03                      9/19 = 0.474                  9..9
+
+    0.05     1e-09                      9/19 = 0.474                  9..9
+    0.05     1e-07                      9/19 = 0.474                  9..9
+    0.05     1e-05                      9/19 = 0.474                  9..9
+    0.05     1e-03                      9/19 = 0.474                  9..9
+
+    0.10     1e-09                      9/19 = 0.474                  9..9
+    0.10     1e-07                      9/19 = 0.474                  9..9
+    0.10     1e-05                      9/19 = 0.474                  9..9
+    0.10     1e-03                      9/19 = 0.474                  9..9
+
+  published warned count 9/19;  worst case observed 9/19
+
+RESULT worst case 9/19 against 9/19

@@ -1,0 +1,13 @@
+range 0.01 to 0.1 (log-uniform), mean share of 19 failures warned:
+  Representation family    0.459  (8.7 of 19)
+  Safety Shell             0.158  (3.0 of 19)
+  CUSUM family             0.686  (13.0 of 19)
+  ratio family / Shell 2.91; CUSUM / Shell 4.35
+
+range 0.005 to 0.2 (log-uniform), mean share of 19 failures warned:
+  Representation family    0.410  (7.8 of 19)
+  Safety Shell             0.155  (2.9 of 19)
+  CUSUM family             0.644  (12.2 of 19)
+  ratio family / Shell 2.65; CUSUM / Shell 4.16
+
+Note: the family's lowest measured point (0.0107) lies just above 0.01; below it the family is scored 0, so the 0.01 to 0.10 area slightly understates the family.

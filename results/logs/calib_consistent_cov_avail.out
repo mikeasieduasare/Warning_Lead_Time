@@ -1,0 +1,5 @@
+=== ALARM-AVAILABILITY RUN of analysis_calibration_consistent.py ===
+pooled-LORO  0.008  coverage 9/19  median lead 0.158
+pooled-LORO  0.010  coverage 9/19  median lead 0.158
+znorm-LORO   0.008  coverage 15/19  median lead 0.158
+znorm-LORO   0.010  coverage 16/19  median lead 0.132

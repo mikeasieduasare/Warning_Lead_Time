@@ -1,0 +1,15 @@
+A. ERRORS AT OR AFTER THE CRITICAL FAILURE POINT (19 failed runs)
+  family 0.010         preceded by an alarm:  14204 of  30422  (0.467)
+  CUSUM 0.005          preceded by an alarm:  20868 of  30422  (0.686)
+  standardized 0.008   preceded by an alarm:  23511 of  30422  (0.773)
+  Shell 0.100          preceded by an alarm:   4999 of  30422  (0.164)
+
+B. SHIFT-ATTRIBUTABLE ERRORS (excess over the run's alpha = 0 errors), ALL 36 RUNS
+  family 0.010         issued at or after the alarm:    25301 of    37500  (0.675)
+        FDA-radiography 0.803  FDA-histopathology 0.686  Linear-radiography 0.610  Linear-histopathology 0.690
+  CUSUM 0.005          issued at or after the alarm:    30864 of    37500  (0.823)
+        FDA-radiography 0.916  FDA-histopathology 0.870  Linear-radiography 0.719  Linear-histopathology 0.871
+  standardized 0.008   issued at or after the alarm:    34003 of    37500  (0.907)
+        FDA-radiography 0.954  FDA-histopathology 0.969  Linear-radiography 0.851  Linear-histopathology 0.921
+  Shell 0.100          issued at or after the alarm:     5915 of    37500  (0.158)
+        FDA-radiography 0.560  FDA-histopathology 0.053  Linear-radiography 0.127  Linear-histopathology 0.102

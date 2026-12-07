@@ -1,0 +1,12 @@
+False-alarm precision check, 2000 surrogates, LORO
+
+  Representation family, per-detector nominal 0.006 (pinned threshold)
+    FDA-radiography           0.01189
+    FDA-histopathology        0.00444
+    Linear-radiography        0.01167
+    Linear-histopathology     0.01117
+    MEAN                      0.00979   range 0.00444-0.01189
+
+  Safety Shell, per-detector nominal 0.01 (published setting)
+    FDA-radiography           0.00450
+    FDA-histopathology        0.00100

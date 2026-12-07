@@ -1,0 +1,64 @@
+Table 2 regenerated under leave-one-run-out calibration
+  per-detector nominal rate 0.05, 400 surrogates,
+  per-run thresholds, surrogate pool excludes the evaluated run.
+
+FDA-radiography
+  detector                        published  LORO mean     min     max
+  AC1                                 0.360     0.1461   0.058   0.230
+  MSP                                 0.040     0.0386   0.028   0.052
+  Energy                              0.050     0.0456   0.033   0.070
+  Mahalanobis                         0.040     0.0369   0.022   0.048
+  MCDropout                           0.035     0.0386   0.025   0.058
+  Conformal                           0.000     0.0000   0.000   0.000
+  SingleFamilyRepresentation              -     0.1156   0.095   0.138
+  SafetyShell                         0.038     0.0164   0.003   0.030
+
+FDA-histopathology
+  detector                        published  LORO mean     min     max
+  AC1                                 0.000     0.0456   0.015   0.168
+  MSP                                 0.040     0.0386   0.028   0.052
+  Energy                              0.065     0.0503   0.033   0.080
+  Mahalanobis                         0.010     0.0378   0.022   0.065
+  MCDropout                           0.033     0.0356   0.018   0.083
+  Conformal                           1.000     1.0000   1.000   1.000
+  SingleFamilyRepresentation              -     0.1183   0.075   0.158
+  SafetyShell                         0.000     0.0064   0.003   0.010
+
+Linear-radiography
+  detector                        published  LORO mean     min     max
+  AC1                                 0.000     0.1567   0.117   0.210
+  MSP                                 0.035     0.0333   0.013   0.050
+  Energy                              0.030     0.0372   0.018   0.070
+  Mahalanobis                         0.040     0.0369   0.022   0.048
+  MCDropout                           0.048     0.0358   0.025   0.058
+  Conformal                           0.000     0.0000   0.000   0.000
+  SingleFamilyRepresentation              -     0.1025   0.060   0.135
+  SafetyShell                         0.000     0.0158   0.010   0.025
+
+Linear-histopathology
+  detector                        published  LORO mean     min     max
+  AC1                                 0.360     0.0267   0.007   0.040
+  MSP                                 0.068     0.0397   0.030   0.048
+  Energy                              0.062     0.0369   0.018   0.058
+  Mahalanobis                         0.040     0.0372   0.022   0.048
+  MCDropout                           0.033     0.0475   0.033   0.068
+  Conformal                           1.000     1.0000   1.000   1.000
+  SingleFamilyRepresentation              -     0.1169   0.095   0.138
+  SafetyShell                         0.058     0.0008   0.000   0.005
+
+====================================================================
+  MEAN across experiments         published       LORO
+  AC1                                 0.180     0.0937
+  MSP                                 0.046     0.0376
+  Energy                              0.052     0.0425
+  Mahalanobis                         0.033     0.0372
+  MCDropout                           0.037     0.0394
+  Conformal                           0.500     0.5000
+  SingleFamilyRepresentation              -     0.1133
+  SafetyShell                         0.024     0.0099
+====================================================================
+
+Every cell above comes from one calibration procedure and is
+therefore comparable to the Safety Shell row and to the primary
+Warning Lead Time results, which use the same LORO thresholds.
+exit=0

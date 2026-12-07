@@ -1,0 +1,13 @@
+=== ALARM-AVAILABILITY RUN of analysis_table1_regen.py ===
+FDA-radiography          ResNet18     failures 0  delta nan (nan, nan)  coverage nan  status {'observed': 0, 'lower_bound': 3, 'unwarned_failure': 0, 'non_estimable': 0}
+FDA-radiography          DenseNet121  failures 0  delta nan (0.000, 0.484)  coverage nan  status {'observed': 0, 'lower_bound': 1, 'unwarned_failure': 0, 'non_estimable': 2}
+FDA-radiography          ViT_B16      failures 1  delta 0.105 (0.000, 0.263)  coverage 1.0  status {'observed': 1, 'lower_bound': 1, 'unwarned_failure': 0, 'non_estimable': 1}
+FDA-histopathology       ResNet18     failures 0  delta nan (0.000, 0.000)  coverage nan  status {'observed': 0, 'lower_bound': 0, 'unwarned_failure': 0, 'non_estimable': 3}
+FDA-histopathology       DenseNet121  failures 0  delta nan (0.000, 0.000)  coverage nan  status {'observed': 0, 'lower_bound': 0, 'unwarned_failure': 0, 'non_estimable': 3}
+FDA-histopathology       ViT_B16      failures 0  delta nan (nan, nan)  coverage nan  status {'observed': 0, 'lower_bound': 1, 'unwarned_failure': 0, 'non_estimable': 2}
+Linear-radiography       ResNet18     failures 3  delta 0.000 (0.000, 0.053)  coverage 0.0  status {'observed': 0, 'lower_bound': 0, 'unwarned_failure': 3, 'non_estimable': 0}
+Linear-radiography       DenseNet121  failures 3  delta 0.000 (0.000, 0.035)  coverage 0.0  status {'observed': 0, 'lower_bound': 0, 'unwarned_failure': 3, 'non_estimable': 0}
+Linear-radiography       ViT_B16      failures 3  delta 0.070 (0.000, 0.088)  coverage 0.3333333333333333  status {'observed': 1, 'lower_bound': 0, 'unwarned_failure': 2, 'non_estimable': 0}
+Linear-histopathology    ResNet18     failures 3  delta 0.000 (0.000, 0.000)  coverage 0.0  status {'observed': 0, 'lower_bound': 0, 'unwarned_failure': 3, 'non_estimable': 0}
+Linear-histopathology    DenseNet121  failures 3  delta 0.018 (0.000, 0.035)  coverage 0.3333333333333333  status {'observed': 1, 'lower_bound': 0, 'unwarned_failure': 2, 'non_estimable': 0}
+Linear-histopathology    ViT_B16      failures 3  delta 0.000 (0.000, 0.070)  coverage 0.0  status {'observed': 0, 'lower_bound': 0, 'unwarned_failure': 3, 'non_estimable': 0}

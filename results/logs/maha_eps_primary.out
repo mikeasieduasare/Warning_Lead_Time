@@ -1,0 +1,45 @@
+Mahalanobis epsilon stress test on PRIMARY threshold seeding, per-detector 0.010
+
+GATE thresholds identical to primary analysis (36 folds x 3): PASS
+GATE baseline coverage 11/19 (expect 11/19): PASS
+baseline median lead 0.211
+
+======================================================================================
+PART 2   global rescaling: d^2_eps' = (eps0/eps') * d^2_eps0
+  exact in the null-dominated limit; tests the code for hidden absolute constants
+======================================================================================
+       eps      factor          coverage   median lead
+     1e-06           1     11/19 = 0.579         0.211   <- published
+     1e-09       1e+03     11/19 = 0.579         0.211
+     1e-08         100     11/19 = 0.579         0.211
+     1e-07          10     11/19 = 0.579         0.211
+     1e-05         0.1     11/19 = 0.579         0.211
+     1e-04        0.01     11/19 = 0.579         0.211
+     1e-03       0.001     11/19 = 0.579         0.211
+
+  INVARIANT across six orders of magnitude.
+
+======================================================================================
+PART 3   adversarial per-image in-span fraction f(x) ~ U(0, f_max)
+  d^2_eps'(x) = S(x) * [ f(x) + (1 - f(x)) * eps0/eps' ]
+  f varies independently per image, which is far rougher than reality
+======================================================================================
+   f_max       eps       coverage range over repeats     warned (min..max)
+    0.01     1e-09                     11/19 = 0.579                11..11
+    0.01     1e-07                     11/19 = 0.579                11..11
+    0.01     1e-05                     11/19 = 0.579                11..11
+    0.01     1e-03            10-11/19 = 0.526-0.579                10..11
+
+    0.05     1e-09                     11/19 = 0.579                11..11
+    0.05     1e-07                     11/19 = 0.579                11..11
+    0.05     1e-05            10-11/19 = 0.526-0.579                10..11
+    0.05     1e-03            10-11/19 = 0.526-0.579                10..11
+
+    0.10     1e-09                     11/19 = 0.579                11..11
+    0.10     1e-07                     11/19 = 0.579                11..11
+    0.10     1e-05            10-11/19 = 0.526-0.579                10..11
+    0.10     1e-03            10-11/19 = 0.526-0.579                10..11
+
+  published warned count 11/19;  worst case observed 10/19
+
+RESULT worst case 10/19 against 11/19

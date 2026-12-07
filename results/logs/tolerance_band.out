@@ -1,0 +1,67 @@
+  FDA-radiography band m=1 (a_tol 0.000) done
+  FDA-radiography band m=2 (a_tol 0.053) done
+  FDA-radiography band m=3 (a_tol 0.105) done
+  FDA-radiography band m=4 (a_tol 0.158) done
+  FDA-radiography band m=5 (a_tol 0.211) done
+  FDA-radiography band m=6 (a_tol 0.263) done
+  FDA-radiography band m=7 (a_tol 0.316) done
+  FDA-radiography band m=8 (a_tol 0.368) done
+  FDA-histopathology band m=1 (a_tol 0.000) done
+  FDA-histopathology band m=2 (a_tol 0.053) done
+  FDA-histopathology band m=3 (a_tol 0.105) done
+  FDA-histopathology band m=4 (a_tol 0.158) done
+  FDA-histopathology band m=5 (a_tol 0.211) done
+  FDA-histopathology band m=6 (a_tol 0.263) done
+  FDA-histopathology band m=7 (a_tol 0.316) done
+  FDA-histopathology band m=8 (a_tol 0.368) done
+  Linear-radiography band m=1 (a_tol 0.000) done
+  Linear-radiography band m=2 (a_tol 0.053) done
+  Linear-radiography band m=3 (a_tol 0.105) done
+  Linear-radiography band m=4 (a_tol 0.158) done
+  Linear-radiography band m=5 (a_tol 0.211) done
+  Linear-radiography band m=6 (a_tol 0.263) done
+  Linear-radiography band m=7 (a_tol 0.316) done
+  Linear-radiography band m=8 (a_tol 0.368) done
+  Linear-histopathology band m=1 (a_tol 0.000) done
+  Linear-histopathology band m=2 (a_tol 0.053) done
+  Linear-histopathology band m=3 (a_tol 0.105) done
+  Linear-histopathology band m=4 (a_tol 0.158) done
+  Linear-histopathology band m=5 (a_tol 0.211) done
+  Linear-histopathology band m=6 (a_tol 0.263) done
+  Linear-histopathology band m=7 (a_tol 0.316) done
+  Linear-histopathology band m=8 (a_tol 0.368) done
+
+family  (per-detector target 0.01)
+   a_tol  coverage  median WLT  non-failing alarmed  median alarm a  unshifted rate  alarms below a_tol (failed runs)
+   0.000    18/19       0.263               15/17           0.316          0.2657                 0/19
+   0.053    18/19       0.263               15/17           0.316          0.2601                 0/19
+   0.105    18/19       0.237               14/17           0.316          0.2323                 5/19
+   0.158    17/19       0.263               14/17           0.368          0.1676                 3/18
+   0.211    16/19       0.237               15/17           0.368          0.1145                 2/18
+   0.263    13/19       0.211               15/17           0.447          0.1174                 2/17
+   0.316     9/19       0.158               13/17           0.474          0.1096                 2/16
+   0.368     9/19       0.105               13/17           0.526          0.0667                 2/15
+
+std_val  (per-detector target 0.01)
+   a_tol  coverage  median WLT  non-failing alarmed  median alarm a  unshifted rate  alarms below a_tol (failed runs)
+   0.000    19/19       0.368               17/17           0.211          0.0338                 0/19
+   0.053    19/19       0.368               17/17           0.211          0.0088                 0/19
+   0.105    19/19       0.316               17/17           0.263          0.0053                 0/19
+   0.158    19/19       0.263               17/17           0.316          0.0040                 0/19
+   0.211    18/19       0.263               17/17           0.368          0.0021                 0/19
+   0.263    16/19       0.211               17/17           0.421          0.0006                 0/19
+   0.316    14/19       0.158               17/17           0.474          0.0001                 0/19
+   0.368    10/19       0.105               17/17           0.526          0.0001                 0/17
+
+shell  (per-detector target 0.01)
+   a_tol  coverage  median WLT  non-failing alarmed  median alarm a  unshifted rate  alarms below a_tol (failed runs)
+   0.000    13/19       0.158               12/17           0.474          0.0035                 0/19
+   0.053    12/19       0.158               14/17           0.474          0.0028                 0/16
+   0.105    12/19       0.158               12/17           0.500          0.0026                 0/16
+   0.158    11/19       0.158               13/17           0.500          0.0025                 0/15
+   0.211    11/19       0.105               13/17           0.526          0.0011                 0/14
+   0.263     9/19       0.105               11/17           0.579          0.0010                 0/15
+   0.316     4/19       0.132               12/17           0.684          0.0009                 0/12
+   0.368     3/19       0.105               12/17           0.737          0.0004                 0/12
+
+wrote tolerance_band.json

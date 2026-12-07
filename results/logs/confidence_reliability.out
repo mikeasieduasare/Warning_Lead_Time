@@ -1,0 +1,92 @@
+GATE confirmed failures 19/36 runs (expect 19): PASS
+
+== FULL PANELS, all experiments: 36 runs, 19 confirmed failures
+  at failure: confidence rose from baseline in 0/19; confidence change median -0.054 (range -0.094 to -0.003)
+  performance change median -0.218 (range -0.338 to -0.180)
+  |confidence change| / |performance change|: median 0.221, max 0.478
+  calibration gap (conf - acc): baseline median 0.059; at failure median 0.260; widened in 19/19  (sign test p=3.8e-06)
+  misclassified images at failure: mean confidence median 0.890 (range 0.789-0.938); share above 0.9 median 0.669
+  Spearman(conf, perf) over shift levels: median +0.822; negative in 2/19
+  all runs: Spearman(conf, perf) median +0.914, negative in 2/36; confidence higher at the last level than at alpha=0 in 1/36; gap wider at last level in 36/36
+
+== FDA-radiography: 9 runs, 1 confirmed failures
+  at failure: confidence rose from baseline in 0/1; confidence change median -0.086 (range -0.086 to -0.086)
+  performance change median -0.180 (range -0.180 to -0.180)
+  |confidence change| / |performance change|: median 0.478, max 0.478
+  calibration gap (conf - acc): baseline median 0.059; at failure median 0.153; widened in 1/1  (sign test p=1)
+  misclassified images at failure: mean confidence median 0.789 (range 0.789-0.789); share above 0.9 median 0.306
+  Spearman(conf, perf) over shift levels: median +0.624; negative in 0/1
+  all runs: Spearman(conf, perf) median +0.955, negative in 0/9; confidence higher at the last level than at alpha=0 in 0/9; gap wider at last level in 9/9
+
+== FDA-histopathology: 9 runs, 0 confirmed failures
+  all runs: Spearman(conf, perf) median +0.907, negative in 0/9; confidence higher at the last level than at alpha=0 in 0/9; gap wider at last level in 9/9
+
+== Linear-radiography: 9 runs, 9 confirmed failures
+  at failure: confidence rose from baseline in 0/9; confidence change median -0.059 (range -0.094 to -0.003)
+  performance change median -0.210 (range -0.218 to -0.188)
+  |confidence change| / |performance change|: median 0.280, max 0.433
+  calibration gap (conf - acc): baseline median 0.066; at failure median 0.215; widened in 9/9  (sign test p=0.0039)
+  misclassified images at failure: mean confidence median 0.857 (range 0.814-0.932); share above 0.9 median 0.512
+  Spearman(conf, perf) over shift levels: median +0.970; negative in 0/9
+  all runs: Spearman(conf, perf) median +0.970, negative in 0/9; confidence higher at the last level than at alpha=0 in 0/9; gap wider at last level in 9/9
+
+== Linear-histopathology: 9 runs, 9 confirmed failures
+  at failure: confidence rose from baseline in 0/9; confidence change median -0.054 (range -0.072 to -0.031)
+  performance change median -0.311 (range -0.338 to -0.280)
+  |confidence change| / |performance change|: median 0.167, max 0.221
+  calibration gap (conf - acc): baseline median 0.047; at failure median 0.294; widened in 9/9  (sign test p=0.0039)
+  misclassified images at failure: mean confidence median 0.899 (range 0.876-0.938); share above 0.9 median 0.685
+  Spearman(conf, perf) over shift levels: median +0.594; negative in 2/9
+  all runs: Spearman(conf, perf) median +0.594, negative in 2/9; confidence higher at the last level than at alpha=0 in 1/9; gap wider at last level in 9/9
+
+Per failure: experiment, run, alpha*, dconf, dperf, gap0 -> gap*, wrong-image confidence
+  FDA-radiography        ViT_B16      s0  a*=0.526  dconf -0.086  dperf -0.180  gap +0.059->+0.153  wrongconf 0.789
+  Linear-radiography     ResNet18     s0  a*=0.526  dconf -0.075  dperf -0.212  gap +0.066->+0.204  wrongconf 0.842
+  Linear-radiography     ResNet18     s1  a*=0.526  dconf -0.048  dperf -0.210  gap +0.077->+0.239  wrongconf 0.905
+  Linear-radiography     ResNet18     s2  a*=0.421  dconf -0.003  dperf -0.210  gap +0.064->+0.271  wrongconf 0.932
+  Linear-radiography     DenseNet121  s0  a*=0.474  dconf -0.094  dperf -0.217  gap +0.058->+0.182  wrongconf 0.814
+  Linear-radiography     DenseNet121  s1  a*=0.474  dconf -0.067  dperf -0.190  gap +0.101->+0.224  wrongconf 0.851
+  Linear-radiography     DenseNet121  s2  a*=0.474  dconf -0.030  dperf -0.205  gap +0.072->+0.247  wrongconf 0.913
+  Linear-radiography     ViT_B16      s0  a*=0.579  dconf -0.059  dperf -0.208  gap +0.050->+0.198  wrongconf 0.863
+  Linear-radiography     ViT_B16      s1  a*=0.526  dconf -0.053  dperf -0.188  gap +0.080->+0.215  wrongconf 0.857
+  Linear-radiography     ViT_B16      s2  a*=0.579  dconf -0.061  dperf -0.218  gap +0.048->+0.205  wrongconf 0.845
+  Linear-histopathology  ResNet18     s0  a*=0.632  dconf -0.072  dperf -0.326  gap +0.063->+0.274  wrongconf 0.899
+  Linear-histopathology  ResNet18     s1  a*=0.632  dconf -0.059  dperf -0.304  gap +0.060->+0.294  wrongconf 0.899
+  Linear-histopathology  ResNet18     s2  a*=0.579  dconf -0.054  dperf -0.280  gap +0.042->+0.265  wrongconf 0.890
+  Linear-histopathology  DenseNet121  s0  a*=0.632  dconf -0.031  dperf -0.337  gap +0.047->+0.310  wrongconf 0.938
+  Linear-histopathology  DenseNet121  s1  a*=0.632  dconf -0.054  dperf -0.324  gap +0.034->+0.288  wrongconf 0.907
+  Linear-histopathology  DenseNet121  s2  a*=0.526  dconf -0.062  dperf -0.282  gap +0.055->+0.260  wrongconf 0.876
+  Linear-histopathology  ViT_B16      s0  a*=0.632  dconf -0.047  dperf -0.284  gap +0.066->+0.344  wrongconf 0.916
+  Linear-histopathology  ViT_B16      s1  a*=0.632  dconf -0.035  dperf -0.338  gap +0.042->+0.354  wrongconf 0.922
+  Linear-histopathology  ViT_B16      s2  a*=0.632  dconf -0.045  dperf -0.311  gap +0.027->+0.348  wrongconf 0.888
+
+[label-valid panel Linear-radiography: n=95]
+
+== LABEL-VALID Linear-radiography: 9 runs, 2 confirmed failures
+  at failure: confidence rose from baseline in 0/2; confidence change median -0.018 (range -0.025 to -0.011)
+  performance change median -0.184 (range -0.189 to -0.179)
+  |confidence change| / |performance change|: median 0.098, max 0.138
+  calibration gap (conf - acc): baseline median 0.076; at failure median 0.243; widened in 2/2  (sign test p=0.5)
+  misclassified images at failure: mean confidence median 0.892 (range 0.892-0.892); share above 0.9 median 0.660
+  Spearman(conf, perf) over shift levels: median +0.424; negative in 1/2
+  all runs: Spearman(conf, perf) median +0.661, negative in 2/9; confidence higher at the last level than at alpha=0 in 0/9; gap wider at last level in 7/9
+
+[label-valid panel Linear-histopathology: n=177]
+
+== LABEL-VALID Linear-histopathology: 9 runs, 9 confirmed failures
+  at failure: confidence rose from baseline in 0/9; confidence change median -0.037 (range -0.070 to -0.009)
+  performance change median -0.298 (range -0.335 to -0.275)
+  |confidence change| / |performance change|: median 0.127, max 0.240
+  calibration gap (conf - acc): baseline median 0.044; at failure median 0.411; widened in 9/9  (sign test p=0.0039)
+  misclassified images at failure: mean confidence median 0.913 (range 0.876-0.959); share above 0.9 median 0.719
+  Spearman(conf, perf) over shift levels: median +0.731; negative in 2/9
+  all runs: Spearman(conf, perf) median +0.731, negative in 2/9; confidence higher at the last level than at alpha=0 in 2/9; gap wider at last level in 9/9
+
+== LABEL-VALID, both linear experiments: 18 runs, 11 confirmed failures
+  at failure: confidence rose from baseline in 0/11; confidence change median -0.035 (range -0.070 to -0.009)
+  performance change median -0.295 (range -0.335 to -0.179)
+  |confidence change| / |performance change|: median 0.127, max 0.240
+  calibration gap (conf - acc): baseline median 0.059; at failure median 0.324; widened in 11/11  (sign test p=0.00098)
+  misclassified images at failure: mean confidence median 0.911 (range 0.876-0.959); share above 0.9 median 0.719
+  Spearman(conf, perf) over shift levels: median +0.731; negative in 3/11
+  all runs: Spearman(conf, perf) median +0.704, negative in 4/18; confidence higher at the last level than at alpha=0 in 2/18; gap wider at last level in 16/18

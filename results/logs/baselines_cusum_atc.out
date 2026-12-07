@@ -1,0 +1,13 @@
+CUSUM (kappa 0.5), family = earliest of Mahalanobis, energy, MC-dropout
+   per-det  family FAR  coverage  median lead  per detector coverage
+     0.002      0.0065    11/19        0.263  Mahalanobis 3/19  Energy 6/19  MCDropout 5/19
+     0.005      0.0208    13/19        0.211  Mahalanobis 5/19  Energy 6/19  MCDropout 6/19
+     0.010      0.0332    14/19        0.211  Mahalanobis 5/19  Energy 6/19  MCDropout 7/19
+     0.020      0.0635    15/19        0.211  Mahalanobis 6/19  Energy 7/19  MCDropout 7/19
+     0.050      0.1449    15/19        0.263  Mahalanobis 6/19  Energy 7/19  MCDropout 8/19
+
+ATC (Garg et al. 2022), alarm when estimated accuracy < 0.70 at two consecutive levels
+  coverage 6/19, median lead 0.053; calibration-pool surrogate alert rate 0.0080
+  per experiment (warned / confirmed): FDA-radiography 0/1; Linear-radiography 4/9; Linear-histopathology 2/9
+  ATC mean absolute error against measured accuracy, radiography runs: 0.062
+  warned failures: Linear-radiography ResNet18 s1 (0.105), Linear-radiography DenseNet121 s0 (0.053), Linear-radiography DenseNet121 s1 (0.053), Linear-radiography ViT_B16 s1 (0.053), Linear-histopathology ResNet18 s0 (0.158), Linear-histopathology DenseNet121 s2 (0.053)

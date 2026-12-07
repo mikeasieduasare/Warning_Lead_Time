@@ -1,0 +1,19 @@
+family per-detector 0.010 FDA-radiography            pool 0.0167  held-out 0.3500
+family per-detector 0.010 FDA-histopathology         pool 0.0194  held-out 0.3247
+family per-detector 0.010 Linear-radiography         pool 0.0175  held-out 0.1367
+family per-detector 0.010 Linear-histopathology      pool 0.0225  held-out 0.2772
+family per-detector 0.010 MEAN  pool 0.0190  held-out 0.2722
+
+Shell  per-detector 0.100 FDA-radiography            pool 0.0339  held-out 0.1944
+Shell  per-detector 0.100 FDA-histopathology         pool 0.0167  held-out 0.1569
+Shell  per-detector 0.100 Linear-radiography         pool 0.0328  held-out 0.1247
+Shell  per-detector 0.100 Linear-histopathology      pool 0.0039  held-out 0.0189
+Shell  per-detector 0.100 MEAN  pool 0.0218  held-out 0.1237
+
+Shell  per-detector 0.050 FDA-radiography            pool 0.0164  held-out 0.1819
+Shell  per-detector 0.050 FDA-histopathology         pool 0.0064  held-out 0.1569
+Shell  per-detector 0.050 Linear-radiography         pool 0.0158  held-out 0.1156
+Shell  per-detector 0.050 Linear-histopathology      pool 0.0008  held-out 0.0000
+Shell  per-detector 0.050 MEAN  pool 0.0099  held-out 0.1136
+
+CAVEAT: held-out nominal region = first 40% of levels (alpha 0 to 0.368), which already contains shift.

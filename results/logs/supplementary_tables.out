@@ -1,0 +1,10 @@
+  PASS  19 confirmed failures at tau 0.70
+  PASS  tau sweep totals 17/19/19/25/31
+  done FDA-radiography
+  done FDA-histopathology
+  done Linear-radiography
+  done Linear-histopathology
+  PASS  warned counts 9/3/3/13/15
+  PASS  Boltzmann crossing within one step of alpha* in 19/19
+  PASS  AICc best counts 21/13/2
+wrote supp_tables.md and five CSVs

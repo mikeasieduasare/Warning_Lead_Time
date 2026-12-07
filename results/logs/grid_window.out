@@ -1,0 +1,42 @@
+============================================================================================
+GRID RESOLUTION   20 levels (published) vs two 10-level subsamples
+============================================================================================
+experiment              view            confirmed  Shell warned  median alpha*
+FDA-radiography         20 levels               1             1          0.526
+FDA-radiography         10 (even)               1             1          0.526
+FDA-radiography         10 (odd)                1             1          0.579
+
+FDA-histopathology      20 levels               0             0             --
+FDA-histopathology      10 (even)               0             0             --
+FDA-histopathology      10 (odd)                0             0             --
+
+Linear-radiography      20 levels               9             1          0.526
+Linear-radiography      10 (even)               9             1          0.526
+Linear-radiography      10 (odd)                9             0          0.579
+
+Linear-histopathology   20 levels               9             1          0.632
+Linear-histopathology   10 (even)               9             0          0.632
+Linear-histopathology   10 (odd)                9             1          0.684
+
+TOTALS across all four experiments:
+  20 levels    confirmed=19   Shell warned=3  coverage=0.158
+  10 (even)    confirmed=19   Shell warned=2  coverage=0.105
+  10 (odd)     confirmed=19   Shell warned=2  coverage=0.105
+
+Note: persistence=2 on a 10-level grid spans twice the alpha range,
+so the coarse rule is strictly harder to satisfy than the fine one.
+
+============================================================================================
+WINDOW LENGTH   sliding window for the dynamical (AC1) family
+============================================================================================
+Only AC1 uses windows, so the representation family is unaffected;
+this moves the Shell and the CSD audit only.
+
+window     confirmed  Shell warned   Shell coverage   CSD positive
+5                 19             3     3/19 = 0.158          19/36
+7                 19             2     2/19 = 0.105          19/32
+9                 19             2     2/19 = 0.105          10/24
+
+Published CSD result: 10 of 19 confirmed failures showed a positive
+pre-failure AC1 trend (chance-level, p=1.00).
+exit=0

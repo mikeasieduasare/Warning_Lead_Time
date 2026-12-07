@@ -1,0 +1,25 @@
+GATE family 11/19 (expect 11), Shell 3/19 (expect 3)
+
+1. alpha = 0 onsets in the family's warned set: [('FDA-radiography', 'ViT_B16', 0)]
+   Shell onset on that run: 0.3684210526315789, dynamical onset 0.3684210526315789, in Shell set: True
+   treating them as baseline alerts: family 10/19, Shell 3/19; both 2, family-only 8, Shell-only 1; exact McNemar p 0.0391
+   as published (counted as warnings): family-only 8, Shell-only 0, p 0.0078
+
+2. discordant failures (family warned, Shell did not):
+   ('Linear-histopathology', 'DenseNet121', 0) 
+   ('Linear-histopathology', 'DenseNet121', 1) 
+   ('Linear-histopathology', 'ResNet18', 1) 
+   ('Linear-histopathology', 'ResNet18', 2) 
+   ('Linear-histopathology', 'ViT_B16', 2) 
+   ('Linear-radiography', 'DenseNet121', 0) 
+   ('Linear-radiography', 'DenseNet121', 1) 
+   ('Linear-radiography', 'ResNet18', 0) 
+   by experiment: {'Linear-histopathology': 5, 'Linear-radiography': 3}
+   by architecture: {'DenseNet121': 4, 'ViT_B16': 1, 'ResNet18': 3}
+   distinct trained models (arch, seed) per experiment: {'Linear-radiography': 3, 'Linear-histopathology': 5}
+
+3. per experiment: confirmed, family warned, Shell warned
+   FDA-radiography         1  family  1  Shell 1
+   FDA-histopathology      0  family  0  Shell 0
+   Linear-radiography      9  family  4  Shell 1
+   Linear-histopathology   9  family  6  Shell 1

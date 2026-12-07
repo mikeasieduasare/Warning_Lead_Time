@@ -1,0 +1,31 @@
+GATE  per-detector 0.05: 13/19 (primary analysis, Table 3: 13/19)  PASSED
+
+per-detector 0.006: family 10/19; Shell subset False; paired 2/1/8/8 (both/Shell-only/family-only/neither); McNemar p 0.0391
+   leads excl. alpha=0 onset: n=10 median 0.211 mean 0.242 range 0.053-0.421; alpha=0 onsets 0
+   shared ('FDA-radiography', 'ViT_B16', 0): family lead 0.42105263157894735
+   shared ('Linear-histopathology', 'DenseNet121', 2): family lead None
+   shared ('Linear-radiography', 'ViT_B16', 2): family lead 0.1578947368421053
+
+per-detector 0.007: family 10/19; Shell subset False; paired 2/1/8/8 (both/Shell-only/family-only/neither); McNemar p 0.0391
+   leads excl. alpha=0 onset: n=10 median 0.211 mean 0.242 range 0.053-0.421; alpha=0 onsets 0
+   shared ('FDA-radiography', 'ViT_B16', 0): family lead 0.42105263157894735
+   shared ('Linear-histopathology', 'DenseNet121', 2): family lead None
+   shared ('Linear-radiography', 'ViT_B16', 2): family lead 0.1578947368421053
+
+per-detector 0.008: family 10/19; Shell subset False; paired 2/1/8/8 (both/Shell-only/family-only/neither); McNemar p 0.0391
+   leads excl. alpha=0 onset: n=9 median 0.211 mean 0.228 range 0.053-0.421; alpha=0 onsets 1
+   shared ('FDA-radiography', 'ViT_B16', 0): family lead 0.5263157894736842
+   shared ('Linear-histopathology', 'DenseNet121', 2): family lead None
+   shared ('Linear-radiography', 'ViT_B16', 2): family lead 0.21052631578947373
+
+per-detector 0.009: family 10/19; Shell subset False; paired 2/1/8/8 (both/Shell-only/family-only/neither); McNemar p 0.0391
+   leads excl. alpha=0 onset: n=9 median 0.211 mean 0.228 range 0.053-0.421; alpha=0 onsets 1
+   shared ('FDA-radiography', 'ViT_B16', 0): family lead 0.5263157894736842
+   shared ('Linear-histopathology', 'DenseNet121', 2): family lead None
+   shared ('Linear-radiography', 'ViT_B16', 2): family lead 0.21052631578947373
+
+per-detector 0.01: family 11/19; Shell subset True; paired 3/0/8/8 (both/Shell-only/family-only/neither); McNemar p 0.0078
+   leads excl. alpha=0 onset: n=10 median 0.211 mean 0.211 range 0.053-0.421; alpha=0 onsets 1
+   shared ('FDA-radiography', 'ViT_B16', 0): family lead 0.5263157894736842
+   shared ('Linear-histopathology', 'DenseNet121', 2): family lead 0.05263157894736842
+   shared ('Linear-radiography', 'ViT_B16', 2): family lead 0.21052631578947373

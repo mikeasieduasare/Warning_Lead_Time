@@ -1,0 +1,17 @@
+BASELINE  pooled-LORO @ nominal 0.01:  FAR=0.0181  coverage 11/19 = 0.579  median lead 0.211
+
+  nominal   znorm FAR  vs baseline      coverage  median lead
+   0.0020      0.0000        0.00x 18/19 = 0.947        0.158
+   0.0040      0.0058        0.32x 18/19 = 0.947        0.158
+   0.0060      0.0058        0.32x 18/19 = 0.947        0.158
+   0.0080      0.0079        0.44x 18/19 = 0.947        0.184
+   0.0100      0.0225        1.25x 18/19 = 0.947        0.184
+
+MATCHED OPERATING POINT: nominal 0.01 gives znorm FAR=0.0225 vs baseline 0.0181
+  znorm-LORO at matched FAR : 18/19 = 0.947  median lead 0.184
+  pooled-LORO (published)   : 11/19 = 0.579  median lead 0.211
+
+  coverage ratio at matched specificity: 1.64x
+
+Only the MATCHED row may be quoted against the published 11/19.
+exit=0

@@ -1,0 +1,24 @@
+THRESHOLD CV across 9 folds, per-detector 0.01, primary seeding
+  FDA-radiography       Mahalanobis pooled-LORO 0.032   arch-LORO 0.563   znorm-LORO 0.006
+  FDA-radiography       Energy      pooled-LORO 0.140   arch-LORO 0.264   znorm-LORO 0.053
+  FDA-radiography       MCDropout   pooled-LORO 0.067   arch-LORO 0.261   znorm-LORO 0.008
+  FDA-histopathology    Mahalanobis pooled-LORO 0.019   arch-LORO 0.743   znorm-LORO 0.016
+  FDA-histopathology    Energy      pooled-LORO 0.023   arch-LORO 0.226   znorm-LORO 0.040
+  FDA-histopathology    MCDropout   pooled-LORO 0.058   arch-LORO 0.403   znorm-LORO 0.056
+  Linear-radiography    Mahalanobis pooled-LORO 0.050   arch-LORO 0.678   znorm-LORO 0.005
+  Linear-radiography    Energy      pooled-LORO 0.023   arch-LORO 0.166   znorm-LORO 0.007
+  Linear-radiography    MCDropout   pooled-LORO 0.027   arch-LORO 0.527   znorm-LORO 0.027
+  Linear-histopathology Mahalanobis pooled-LORO 0.035   arch-LORO 0.777   znorm-LORO 0.007
+  Linear-histopathology Energy      pooled-LORO 0.033   arch-LORO 0.166   znorm-LORO 0.032
+  Linear-histopathology MCDropout   pooled-LORO 0.043   arch-LORO 0.516   znorm-LORO 0.004
+  pooled-LORO  CV range 0.019 to 0.140
+  arch-LORO    CV range 0.166 to 0.777
+  znorm-LORO   CV range 0.004 to 0.056
+  gate: pooled thresholds identical to primary: PASS
+
+arch-LORO coverage 14/19, median lead 0.289
+arch-LORO family false-alarm rate, offset 0, Table 2 path:
+  FDA-radiography        0.00000
+  FDA-histopathology     0.00000
+  Linear-radiography     0.00000
+  Linear-histopathology  0.00000

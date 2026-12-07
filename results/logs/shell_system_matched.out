@@ -1,0 +1,24 @@
+VALIDATION at the published operating point (per-detector 0.01)
+  reconstructed Shell coverage : 3/19
+  published                    : 3/19
+  warned set matches published : True
+  PASSED
+
+Shell at increasing operating points (250 surrogates, LORO)
+  target: achieved system FAR = 0.02, where the single family gets 11/19
+
+  nominal   Shell system FAR    Shell coverage  median lead
+    0.010             0.0014      3/19 = 0.158        0.158
+    0.020             0.0051      3/19 = 0.158        0.158
+    0.050             0.0148      3/19 = 0.158        0.158
+    0.100             0.0233      3/19 = 0.158        0.158
+    0.150             0.0316      3/19 = 0.158        0.158
+    0.200             0.0411      3/19 = 0.158        0.158
+
+MATCHED SYSTEM OPERATING POINT: nominal 0.1 gives Shell FAR=0.0233 (target 0.02)
+  Shell at matched system FAR : 3/19 = 0.158  median lead 0.158
+  single family at FAR 0.02   : 11/19 = 0.579
+
+  The Shell still loses at matched system specificity.
+  The conclusion survives BOTH matching conventions -- report both.
+exit=0

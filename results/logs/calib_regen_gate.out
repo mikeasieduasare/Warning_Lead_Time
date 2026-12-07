@@ -1,0 +1,4 @@
+mode gate, offsets [0], 400 surrogates, Table 2 estimator (per-run seeds)
+  scheme       nominal       FAR       sd      cov    lead
+  pooled-LORO     0.006   0.01028        -    11/19   0.211
+  GATE vs matched_uncertainty.out: FAILED  got [0.01028] want [0.00972]

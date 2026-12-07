@@ -1,0 +1,67 @@
+=== ALARM-AVAILABILITY RUN of analysis_primary_B.py ===
+confirmed failures at tau=0.70: 19
+
+GATES
+  PASS  family at 0.05: 13/19 (Table 3)
+  PASS  Shell at 0.05: published warned set
+  FAIL  Shell leads 0.105 / 0.158 / 0.263
+   (relaxed) gate failed: Shell leads 0.105 / 0.158 / 0.263
+
+OPTION B  family per-detector 0.010 vs Shell (published 0.05; matched 0.10)
+  family 9/19; Shell@0.05 3/19; Shell@0.10 3/19; same Shell set at 0.05 and 0.10: True
+  Shell set contained in family: False; paired both/Shell-only/family-only/neither 2/1/7/9; exact McNemar p 0.0703
+  family leads excl. alpha=0 onset: n=9 median 0.158 mean 0.228 range 0.053-0.474; alpha=0 onsets []
+  including alpha=0 run(s): n=9 median 0.158 mean 0.228
+  rate-free share (a*-onset)/a*, excl. alpha=0: median 0.333 range 0.100-0.900 (n=9)
+  shared failures, lead: family | Shell@0.05 | Shell@0.10
+    ('FDA-radiography', 'ViT_B16', 0)                0.474 | 0.105 | 0.105
+    ('Linear-histopathology', 'DenseNet121', 2)      nan | 0.053 | 0.105
+    ('Linear-radiography', 'ViT_B16', 2)             0.158 | 0.211 | 0.211
+  sole detector of the warning: {'Mahalanobis': 2, 'Energy': 3, 'MCDropout': 3}; more than one: 1; family without MC-Dropout 6/19
+
+OPTION A (reported in one sentence)  family per-detector 0.006: 9/19, shared 2, Shell-only 1, McNemar p 0.0703
+
+FDA-radiography energy threshold by fold, per-detector 0.010 (primary):
+  ResNet180:-1.833  ResNet181:-1.833  ResNet182:-1.833  DenseNet1210:-1.833  DenseNet1211:-1.975  DenseNet1212:-1.833  ViT_B160:-2.672  ViT_B161:-1.710  ViT_B162:-1.833
+
+OPERATING CURVE coverage (primary thresholds)
+  family nominal 0.005: 9/19
+  family nominal 0.006: 9/19
+  family nominal 0.010: 9/19
+  family nominal 0.050: 13/19
+  family nominal 0.100: 14/19
+  family nominal 0.200: 16/19
+  family nominal 0.400: 18/19
+  Shell  nominal 0.010: 2/19
+  Shell  nominal 0.020: 2/19
+  Shell  nominal 0.050: 3/19
+  Shell  nominal 0.100: 3/19
+  Shell  nominal 0.150: 3/19
+  Shell  nominal 0.200: 3/19
+  Shell  nominal 0.300: 4/19
+  Shell  nominal 0.400: 4/19
+  Shell  nominal 0.600: 6/19
+  Shell  nominal 0.800: 9/19
+
+TAU (family per-detector 0.010, Shell 0.05; primary thresholds)
+  PASS  tau 0.6: Shell 3/17 matches published
+   tau 0.60: confirmed 17  Shell 3/17=0.176  family 12/17=0.706  ratio 4.00  median lead 0.342
+  PASS  tau 0.65: Shell 3/19 matches published
+   tau 0.65: confirmed 19  Shell 3/19=0.158  family 12/19=0.632  ratio 4.00  median lead 0.237
+  PASS  tau 0.7: Shell 3/19 matches published
+   tau 0.70: confirmed 19  Shell 3/19=0.158  family 9/19=0.474  ratio 3.00  median lead 0.158
+  PASS  tau 0.75: Shell 4/25 matches published
+   tau 0.75: confirmed 25  Shell 4/25=0.160  family 12/25=0.480  ratio 3.00  median lead 0.263
+  FAIL  tau 0.8: Shell 2/31 matches published
+   (relaxed) gate failed: tau 0.8: Shell 2/31 matches published
+   tau 0.80: confirmed 31  Shell 2/31=0.065  family 16/31=0.516  ratio 8.00  median lead 0.316
+  decoupled (tau_acc, tau_auc):
+   0.65 0.65: confirmed 19  Shell 3/19=0.158  family 12/19=0.632  ratio 4.00
+   0.65 0.70: confirmed 19  Shell 3/19=0.158  family 11/19=0.579  ratio 3.67
+   0.65 0.75: confirmed 23  Shell 3/23=0.130  family 14/23=0.609  ratio 4.67
+   0.70 0.65: confirmed 19  Shell 3/19=0.158  family 10/19=0.526  ratio 3.33
+   0.70 0.70: confirmed 19  Shell 3/19=0.158  family 9/19=0.474  ratio 3.00
+   0.70 0.75: confirmed 23  Shell 3/23=0.130  family 12/23=0.522  ratio 4.00
+   0.75 0.65: confirmed 21  Shell 4/21=0.190  family 10/21=0.476  ratio 2.50
+   0.75 0.70: confirmed 21  Shell 4/21=0.190  family 9/21=0.429  ratio 2.25
+   0.75 0.75: confirmed 25  Shell 4/25=0.160  family 12/25=0.480  ratio 3.00

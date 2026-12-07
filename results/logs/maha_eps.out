@@ -1,0 +1,102 @@
+======================================================================================
+PART 1   is the score dominated by the eps-floored null space?
+  rank(cov) <= n_cal - n_classes = 498;  null dim = d - 498
+  a well-conditioned Mahalanobis distance is O(d), so median/d ~ 1
+======================================================================================
+experiment              arch              d  null dim     median S   median/d
+FDA-radiography         ResNet18        512        14    4.721e+05      922.1
+FDA-radiography         ResNet18        512        14    3.309e+05      646.2
+FDA-radiography         ResNet18        512        14    3.722e+05      727.0
+FDA-radiography         DenseNet121    1024       526    1.522e+06     1486.0
+FDA-radiography         DenseNet121    1024       526    1.428e+06     1394.7
+FDA-radiography         DenseNet121    1024       526    1.254e+06     1224.7
+FDA-radiography         ViT_B16         768       270    8.391e+04      109.3
+FDA-radiography         ViT_B16         768       270     6.72e+05      875.0
+FDA-radiography         ViT_B16         768       270    5.961e+05      776.2
+FDA-histopathology      ResNet18        512        14    2.251e+05      439.7
+FDA-histopathology      ResNet18        512        14    1.702e+05      332.4
+FDA-histopathology      ResNet18        512        14    2.378e+05      464.5
+FDA-histopathology      DenseNet121    1024       526    1.524e+06     1488.1
+FDA-histopathology      DenseNet121    1024       526    1.541e+06     1504.8
+FDA-histopathology      DenseNet121    1024       526    1.378e+06     1345.6
+FDA-histopathology      ViT_B16         768       270    4.718e+05      614.3
+FDA-histopathology      ViT_B16         768       270    1.969e+05      256.4
+FDA-histopathology      ViT_B16         768       270     3.02e+05      393.2
+Linear-radiography      ResNet18        512        14    8.204e+05     1602.3
+Linear-radiography      ResNet18        512        14    4.186e+05      817.5
+Linear-radiography      ResNet18        512        14    1.007e+06     1965.9
+Linear-radiography      DenseNet121    1024       526     3.19e+06     3115.5
+Linear-radiography      DenseNet121    1024       526    2.788e+06     2722.2
+Linear-radiography      DenseNet121    1024       526    2.392e+06     2336.2
+Linear-radiography      ViT_B16         768       270    8.216e+04      107.0
+Linear-radiography      ViT_B16         768       270    4.206e+05      547.6
+Linear-radiography      ViT_B16         768       270    6.413e+05      835.0
+Linear-histopathology   ResNet18        512        14    1.968e+05      384.3
+Linear-histopathology   ResNet18        512        14     5.69e+05     1111.4
+Linear-histopathology   ResNet18        512        14    4.666e+05      911.3
+Linear-histopathology   DenseNet121    1024       526    2.797e+06     2731.4
+Linear-histopathology   DenseNet121    1024       526    2.193e+06     2141.9
+Linear-histopathology   DenseNet121    1024       526    1.979e+06     1932.5
+Linear-histopathology   ViT_B16         768       270    7.026e+05      914.9
+Linear-histopathology   ViT_B16         768       270    3.275e+05      426.4
+Linear-histopathology   ViT_B16         768       270    4.052e+05      527.6
+
+  inflation over the well-conditioned expectation: min 107x   median 893x   max 3116x
+    ResNet18      null dim   14   median inflation     772x
+    DenseNet121   null dim  526   median inflation    1719x
+    ViT_B16       null dim  270   median inflation     538x
+
+  Implied in-span fraction f = A/S is approximately d/median(S), i.e. ~0.0011.
+  The eps-floored null space therefore supplies ~99.9% of the score.
+
+  baseline (published pooled-LORO, unmodified): 11/19 = 0.579
+
+======================================================================================
+PART 2   global rescaling: d^2_eps' = (eps0/eps') * d^2_eps0
+  exact in the null-dominated limit; tests the code for hidden absolute constants
+======================================================================================
+       eps      factor          coverage   median lead
+     1e-06           1     11/19 = 0.579         0.211   <- published
+     1e-09       1e+03     11/19 = 0.579         0.211
+     1e-08         100     11/19 = 0.579         0.211
+     1e-07          10     11/19 = 0.579         0.211
+     1e-05         0.1     11/19 = 0.579         0.211
+     1e-04        0.01     11/19 = 0.579         0.211
+     1e-03       0.001     11/19 = 0.579         0.211
+
+  INVARIANT across six orders of magnitude.
+
+======================================================================================
+PART 3   adversarial per-image in-span fraction f(x) ~ U(0, f_max)
+  d^2_eps'(x) = S(x) * [ f(x) + (1 - f(x)) * eps0/eps' ]
+  f varies independently per image, which is far rougher than reality
+======================================================================================
+   f_max       eps       coverage range over repeats     warned (min..max)
+    0.01     1e-09                     11/19 = 0.579                11..11
+    0.01     1e-07                     11/19 = 0.579                11..11
+    0.01     1e-05                     11/19 = 0.579                11..11
+    0.01     1e-03            10-11/19 = 0.526-0.579                10..11
+
+    0.05     1e-09                     11/19 = 0.579                11..11
+    0.05     1e-07                     11/19 = 0.579                11..11
+    0.05     1e-05            10-11/19 = 0.526-0.579                10..11
+    0.05     1e-03            10-11/19 = 0.526-0.579                10..11
+
+    0.10     1e-09                     11/19 = 0.579                11..11
+    0.10     1e-07                     11/19 = 0.579                11..11
+    0.10     1e-05            10-11/19 = 0.526-0.579                10..11
+    0.10     1e-03            10-11/19 = 0.526-0.579                10..11
+
+  published warned count 11/19;  worst case observed 10/19
+
+======================================================================================
+VERDICT
+======================================================================================
+  the eps-floored null space supplies ~99.9% of the Mahalanobis score,
+  so changing eps is, to that accuracy, a global rescaling of the score;
+  all thresholds are score-distribution quantiles, and coverage is invariant under rescaling;
+  under an adversarial per-image in-span fraction the warned count never falls below 10/19 against the published 11/19.
+
+  This does NOT substitute for a literal eps sweep, which needs the
+  penultimate features. It establishes the weaker but sufficient claim that
+  no reported result is contingent on the specific value eps = 1e-6.

@@ -1,0 +1,31 @@
+GATE OK   19 confirmed failures (got 19)
+GATE OK   family 0.010 crossing 11/19 (got 11)
+GATE OK   Shell 0.10 crossing 3/19 (got 3)
+
+POOLED LORO (primary thresholds)
+  family, per-detector 0.010 (FAR .019) crossing      11/19  median lead 0.211
+  family, per-detector 0.010 (FAR .019) available      9/19  median lead 0.158
+  family, per-detector 0.010 (FAR .019) available_le  11/19  median lead 0.158
+  Shell, per-detector 0.10 (FAR .022) crossing       3/19  median lead 0.158
+  Shell, per-detector 0.10 (FAR .022) available      3/19  median lead 0.105
+  Shell, per-detector 0.10 (FAR .022) available_le   3/19  median lead 0.105
+  Shell, per-detector 0.05 (FAR .010) crossing       3/19  median lead 0.158
+  Shell, per-detector 0.05 (FAR .010) available      3/19  median lead 0.105
+  Shell, per-detector 0.05 (FAR .010) available_le   3/19  median lead 0.105
+  family, per-detector 0.05 (FAR .113) crossing      13/19  median lead 0.263
+  family, per-detector 0.05 (FAR .113) available     13/19  median lead 0.211
+  family, per-detector 0.05 (FAR .113) available_le  13/19  median lead 0.211
+  paired, alarm available before failure level: family only 7, Shell only 1, both 2; exact McNemar p = 0.0703
+  family onsets at alpha = 0: 1 [('FDA-radiography', 'ViT_B16', 0)]
+
+ZNORM-LORO (each run standardized on its own first 40% of levels), per-detector 0.008 (FAR .014)
+GATE OK   znorm crossing 18/19 (got 18)
+  znorm family                       crossing      18/19  median lead 0.158
+  znorm family                       available     15/19  median lead 0.158
+  znorm family                       available_le  18/19  median lead 0.105
+  baseline = first 8 levels (alpha <= 0.368)
+  alarm available before failure AND after baseline acquired: 15/19  median lead 0.158
+  failures whose CFP lies inside the baseline window: 0
+  (pooled family, for comparison: alarm available before failure and after level 8: 4/19)
+
+CFP range 0.421 to 0.632; baseline window ends alpha 0.368

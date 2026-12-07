@@ -1,0 +1,5 @@
+label-valid failures 12
+[('FDA-radiography', 'ViT_B16', 0), ('Linear-histopathology', 'DenseNet121', 0), ('Linear-histopathology', 'DenseNet121', 1), ('Linear-histopathology', 'DenseNet121', 2), ('Linear-histopathology', 'ResNet18', 0), ('Linear-histopathology', 'ResNet18', 1), ('Linear-histopathology', 'ResNet18', 2), ('Linear-histopathology', 'ViT_B16', 0), ('Linear-histopathology', 'ViT_B16', 1), ('Linear-histopathology', 'ViT_B16', 2), ('Linear-radiography', 'DenseNet121', 2), ('Linear-radiography', 'ResNet18', 2)]
+family warned 7 Shell warned 2 Shell subset True McNemar 0.0625
+not lv: [('Linear-radiography', 'DenseNet121', 0), ('Linear-radiography', 'DenseNet121', 1), ('Linear-radiography', 'ResNet18', 0), ('Linear-radiography', 'ResNet18', 1), ('Linear-radiography', 'ViT_B16', 0), ('Linear-radiography', 'ViT_B16', 1), ('Linear-radiography', 'ViT_B16', 2)]
+family on not-lv 4 shell on not-lv 1

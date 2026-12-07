@@ -1,0 +1,21 @@
+  done FDA-radiography
+  done FDA-histopathology
+  done Linear-radiography
+  done Linear-histopathology
+
+FIXED BANDS (no design step)
+  a_tol 0.000: post-failure errors intercepted 1.000; warned 19/19; routed share failed 0.829, never-failing 0.759; routed predictions that were errors 0.257
+  a_tol 0.053: post-failure errors intercepted 1.000; warned 19/19; routed share failed 0.816, never-failing 0.744; routed predictions that were errors 0.259
+  a_tol 0.105: post-failure errors intercepted 1.000; warned 19/19; routed share failed 0.776, never-failing 0.715; routed predictions that were errors 0.266
+  a_tol 0.158: post-failure errors intercepted 1.000; warned 19/19; routed share failed 0.726, never-failing 0.674; routed predictions that were errors 0.275
+  a_tol 0.211: post-failure errors intercepted 1.000; warned 18/19; routed share failed 0.671, never-failing 0.635; routed predictions that were errors 0.284
+  a_tol 0.263: post-failure errors intercepted 0.979; warned 16/19; routed share failed 0.603, never-failing 0.588; routed predictions that were errors 0.295
+  a_tol 0.316: post-failure errors intercepted 0.910; warned 14/19; routed share failed 0.529, never-failing 0.544; routed predictions that were errors 0.302
+  a_tol 0.368: post-failure errors intercepted 0.795; warned 10/19; routed share failed 0.418, never-failing 0.479; routed predictions that were errors 0.309
+
+DESIGN PROCEDURE (band chosen on the other 35 runs)
+  target 0.80: intercepted 0.810; warned 13/19; routed share failed 0.474, never-failing 0.544; routed predictions that were errors 0.295; bands chosen {'0.3157894736842105': 31, '0.3684210526315789': 5}
+  target 0.90: intercepted 0.910; warned 14/19; routed share failed 0.529, never-failing 0.544; routed predictions that were errors 0.302; bands chosen {'0.3157894736842105': 36}
+  target 0.95: intercepted 0.979; warned 16/19; routed share failed 0.603, never-failing 0.588; routed predictions that were errors 0.295; bands chosen {'0.2631578947368421': 36}
+
+wrote interceptor.json
